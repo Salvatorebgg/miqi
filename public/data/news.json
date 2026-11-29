@@ -1,7 +1,687 @@
 {
-  "generatedAt": "2026-11-29T13:22:02.672Z",
+  "generatedAt": "2026-11-29T22:40:03.319Z",
   "stale": false,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/iplayer/episode/m0035186?at_medium=rss&at_campaign=rss",
+      "title": "Watch: Match of the Day",
+      "summary": "On a big Sunday of Premier League action, Arsenal face Manchester City.",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035186?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/iplayer/episode/m0035186?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-30T00:01:59.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/articles/cwm25l9e7enno?at_medium=rss&at_campaign=rss",
+      "title": "'Serial losers to winners' - O'Kane hails Dunloy heroes",
+      "summary": "Dunloy camogie manager Gary O'Kane pays tribute to his team who have transformed from \"serial losers to serial winners\" to reach their first All-Ireland Club camogie final.",
+      "url": "https://www.bbc.co.uk/sport/articles/cwm25l9e7enno?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/articles/cwm25l9e7enno?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T22:34:26.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+      "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
+      "summary": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
+      "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-11-29T22:26:45.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c9p835mr6vrgo?at_medium=rss&at_campaign=rss",
+      "title": "109-year-old Sirius win Swedish title for first time on dramatic final day",
+      "summary": "Swedish club Sirius win the country's top flight league, Allsvenskan, for the first time in their 119-year history.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9p835mr6vrgo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/c9p835mr6vrgo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T21:46:15.000Z"
+    },
+    {
+      "id": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door sess",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "canonicalUrl": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source": "The Verge · AI",
+      "category": "ai",
+      "publishedAt": "2026-11-29T21:43:48.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/iplayer/episode/l00594rz?at_medium=rss&at_campaign=rss",
+      "title": "Bundesliga",
+      "summary": "Watch highlights from matchday 11 in the Bundesliga.",
+      "url": "https://www.bbc.co.uk/iplayer/episode/l00594rz?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/iplayer/episode/l00594rz?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T21:42:57.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/cwe85zdmgzjeo?at_medium=rss&at_campaign=rss",
+      "title": "Russell's bad luck continues as Ferrari suffer 'painful' end to season",
+      "summary": "Fate, destiny - whatever you want to call it - intervened again for George Russell just when it looked like things might finally go this way at a grand prix.",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cwe85zdmgzjeo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/formula1/articles/cwe85zdmgzjeo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T21:39:57.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/investingclub/2026/11/29/jim-cramer-why-fridays-market-rally-which-even-lifted-nvidia-looks-like-a-turning-point.html",
+      "title": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
+      "summary": "A couple of things happened that should make you think twice about the doom and gloom that brought us to this place.",
+      "url": "https://www.cnbc.com/investingclub/2026/11/29/jim-cramer-why-fridays-market-rally-which-even-lifted-nvidia-looks-like-a-turning-point.html",
+      "canonicalUrl": "https://www.cnbc.com/investingclub/2026/11/29/jim-cramer-why-fridays-market-rally-which-even-lifted-nvidia-looks-like-a-turning-point.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-11-29T21:37:56.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cm3egp9x124lo?at_medium=rss&at_campaign=rss",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm3egp9x124lo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cm3egp9x124lo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T21:32:07.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=rss&at_campaign=rss",
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=rss&at_campaign=rss",
+      "source": "BBC News · World",
+      "category": "general",
+      "publishedAt": "2026-11-29T21:25:49.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/videos/cmrlg2n5egpxo?at_medium=rss&at_campaign=rss",
+      "title": "Watch highlights as Hearts beat Celtic in Scottish Premiership",
+      "summary": "Watch highlights as Heart of Midlothian defeat Celtic 3-1 to move into third place in the Scottish Premiership, with the visitors left trailing leaders Rangers by two points.",
+      "url": "https://www.bbc.co.uk/sport/videos/cmrlg2n5egpxo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/videos/cmrlg2n5egpxo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T21:20:47.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=rss&at_campaign=rss",
+      "title": "Richarlison on Man Utd's radar for January - Monday's gossip",
+      "summary": "Manchester United target Richarlison in January, Chelsea do not want Alejandro Garnacho to return from Aston Villa and three Serie A clubs are eyeing Joshua Zirkzee.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T21:16:24.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=rss&at_campaign=rss",
+      "title": "Harry Styles fan injured after falling from balcony at concert",
+      "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+      "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=rss&at_campaign=rss",
+      "source": "BBC News · World",
+      "category": "general",
+      "publishedAt": "2026-11-29T21:00:57.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=rss&at_campaign=rss",
+      "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
+      "summary": "Manchester City will make an official complaint about a number of key decisions in the loss to Arsenal. Were they right?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T20:44:18.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/cvrlg2800jewo?at_medium=rss&at_campaign=rss",
+      "title": "What more could Russell have done? Qatar Grand Prix driver ratings",
+      "summary": "BBC Radio 5 Live F1 commentator Harry Benjamin rates how the drivers performed during the Qatar Grand Prix.",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cvrlg2800jewo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/formula1/articles/cvrlg2800jewo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T20:36:52.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=rss&at_campaign=rss",
+      "title": "Arsenal not at their best - but do they have realistic title rivals?",
+      "summary": "BBC Sport looks at if there is still a title race following Arsenal's draw with Manchester City.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T20:30:23.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cme39x1pp297o?at_medium=rss&at_campaign=rss",
+      "title": "Holders Celtic drawn with Motherwell in Scottish Cup",
+      "summary": "Holders Celtic are drawn away to Motherwell in one of two all-Premiership ties in the fourth round of the Scottish Cup.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cme39x1pp297o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cme39x1pp297o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T20:20:27.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/snooker/videos/cmd91k83z10wo?at_medium=rss&at_campaign=rss",
+      "title": "Final-frame brilliance sees O'Sullivan beats Lisowski in opener",
+      "summary": "Ronnie O'Sullivan progresses to the next round of the UK Championship after a stylish victory over fellow countryman Jack Lisowski, with a vintage 133 clearance in the final frame.",
+      "url": "https://www.bbc.co.uk/sport/snooker/videos/cmd91k83z10wo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/snooker/videos/cmd91k83z10wo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T20:20:19.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/videos/c804wgpyddzqo?at_medium=rss&at_campaign=rss",
+      "title": "Raphinha scores hat-trick in five-star Barcelona win",
+      "summary": "Raphinha stars for Barcelona as they thrash Deportivo in their La Liga clash, leaving Hansi Flick's side five points clear at the top of the table following Real Madrid's loss to Alaves.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c804wgpyddzqo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/videos/c804wgpyddzqo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T20:12:13.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+      "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+      "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
+      "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-11-29T20:10:34.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cq5y1p52em4po?at_medium=rss&at_campaign=rss",
+      "title": "Impressive Bournemouth emerging as Champions League contenders",
+      "summary": "After beating Fulham to earn a sixth straight win in the Premier League, will Bournemouth disrupt the established order and qualify for the Champions League this season?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq5y1p52em4po?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cq5y1p52em4po?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T20:00:30.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/videos/c52e8n9r7vrko?at_medium=rss&at_campaign=rss",
+      "title": "Everton hold Liverpool in entertaining Merseyside derby",
+      "summary": "Everton fight back after Dominik Szoboszlai gives Liverpool an early lead, putting on an impressive display at the Hill Dickinson Stadium to claim a well-earned point in another Merseyside derby spectacle.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c52e8n9r7vrko?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/videos/c52e8n9r7vrko?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T20:00:29.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=rss&at_campaign=rss",
+      "title": "Arsenal and Man City play out controversy-filled draw",
+      "summary": "Jurrien Timber grabs a late equaliser for Arsenal as they share the spoils with Man City in match featuring VAR involvement in several key decisions.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T20:00:10.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/videos/cmn0d262047zo?at_medium=rss&at_campaign=rss",
+      "title": "Maddison stars in Spurs victory over 10-man Sunderland",
+      "summary": "James Maddison scores twice, including a goal directly from a corner, as Spurs defeat a struggling Sunderland were down to10 men for much of the game following Thomas Meunier's straight red card.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmn0d262047zo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/videos/cmn0d262047zo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T20:00:07.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/videos/c6808dzdny75o?at_medium=rss&at_campaign=rss",
+      "title": "Bournemouth continue incredible run with win at Fulham",
+      "summary": "Bournemouth extend their Premier League win streak to six games following tight affair against Fulham, with substitute Justin Kluivert scoring the winner before seeing red.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6808dzdny75o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/videos/c6808dzdny75o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T20:00:05.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/videos/cm9q8yzyx54po?at_medium=rss&at_campaign=rss",
+      "title": "Hull hold off late Palace push for back-to-back wins",
+      "summary": "Hull City survive a late scare from Crystal Palace to earn back-to-back league wins and spoil Thomas Frank's first home league game in charge.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm9q8yzyx54po?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/videos/cm9q8yzyx54po?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T20:00:02.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/videos/c6kg7jljrl4eo?at_medium=rss&at_campaign=rss",
+      "title": "Newcastle earn needed win against high-flying Brighton",
+      "summary": "Newcastle earn their first victory in four games in a resolute performance against Brighton, inflicting the Seagulls' first home defeat of the season and their second league loss in a row.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6kg7jljrl4eo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/videos/c6kg7jljrl4eo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T19:59:57.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/tennis/videos/cq62p5dn6y22o?at_medium=rss&at_campaign=rss",
+      "title": "'Too good' - Alcaraz beats Cobolli to set up Davis Cup doubles decider",
+      "summary": "Spain's Carlos Alcaraz sees off Italy's Flavio Cobolli to level the final of the Davis Cup final and set up a doubles decider.",
+      "url": "https://www.bbc.co.uk/sport/tennis/videos/cq62p5dn6y22o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/tennis/videos/cq62p5dn6y22o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T19:58:46.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
+      "title": "'Hunger Games' feasts at lackluster Thanksgiving box office",
+      "summary": "The Thanksgiving holiday generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to Rentrak.",
+      "url": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-11-29T19:55:37.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/c64gn7j7n2p8o?at_medium=rss&at_campaign=rss",
+      "title": "Wales players who helped shape encouraging autumn",
+      "summary": "BBC Sport talks to four Wales players who have had a memorable month for different reasons as a feelgood factor returns to Welsh rugby.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c64gn7j7n2p8o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/c64gn7j7n2p8o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T19:55:29.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/rugby-union/videos/cw62p9rn2qy2o?at_medium=rss&at_campaign=rss",
+      "title": "France win Nations Championship after remarkable late drama",
+      "summary": "France win the Nations Championship in an all-time classic game against South Africa, with Theo Attissogbe scoring a try in the closing seconds of the match to break Sprinboks hearts.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/videos/cw62p9rn2qy2o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/rugby-union/videos/cw62p9rn2qy2o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T19:48:07.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/videos/cmd71yq0e71qo?at_medium=rss&at_campaign=rss",
+      "title": "'We made life very difficult for ourselves' - Arteta",
+      "summary": "Arsenal manager Mikel Arteta is left to rue mistakes his side made in their draw with Man City, both on the ball and in front of goal, saying he doesn't know why they occured.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmd71yq0e71qo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/videos/cmd71yq0e71qo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T19:46:05.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/rugby-union/videos/ckge35yqj8j5o?at_medium=rss&at_campaign=rss",
+      "title": "France score sensational last-gasp try to win Nations Championship",
+      "summary": "A South Africa victory in the final of the Nations Championship looks imminent until Theo Attissogbe scores one of the most dramatic tries of all time, earning France the title in the dying embers of an incredible game.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/videos/ckge35yqj8j5o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/rugby-union/videos/ckge35yqj8j5o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T19:43:40.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/c6zxvkg8zxggo?at_medium=rss&at_campaign=rss",
+      "title": "France beat Springboks to win Nations Championship in all-time classic",
+      "summary": "France beat South Africa in an all-time classic to claim the inaugural Nations Championship title at Twickenham.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6zxvkg8zxggo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/c6zxvkg8zxggo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T19:20:51.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+      "title": "I&#x2019;ve been married for 58 years. It&#x2019;s &#x2018;our&#x2019; money, not &#x2018;his&#x2019; and &#x2018;hers.&#x2019; Why do so many couples keep their finances separate?",
+      "summary": "&#x201c;My wife stopped working outside the home in 1970.&#x201d;",
+      "url": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-11-29T19:15:00.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmkg51j3rp32o?at_medium=rss&at_campaign=rss",
+      "title": "Police charge Hearts fan over alleged hate crime at Celtic match",
+      "summary": "Police Scotland said a 36-year-old man has been arrested and charged with a hate crime.",
+      "url": "https://www.bbc.co.uk/news/articles/cmkg51j3rp32o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cmkg51j3rp32o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T19:02:26.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it&#x2019;s done for my 401(k). Am I a hypocrite?",
+      "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
+      "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-11-29T19:00:00.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cqn7060pjkreo?at_medium=rss&at_campaign=rss",
+      "title": "Brilliant Bouaddi and Anderson impress - Arsenal v Man City player ratings",
+      "summary": "How Arsenal and Man City players rated in Sunday's Premier League match.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn7060pjkreo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cqn7060pjkreo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T18:34:56.000Z"
+    },
+    {
+      "id": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
+      "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
+      "summary": "Stormy weather is forecast for one of the busiest periods of the year for travel, with the TSA saying it will screen three million people at U.S. airports on Sunday alone.",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
+      "canonicalUrl": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
+      "source": "NPR · Top Stories",
+      "category": "general",
+      "publishedAt": "2026-11-29T18:18:29.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cqgm3x7yv937o?at_medium=rss&at_campaign=rss",
+      "title": "Palace 'embarrassing' in defeat but can they turn it around?",
+      "summary": "Crystal Palace's 3-2 home defeat by Hull in a \"must-win\" game was \"embarrassing\" according to goalscorer Jorgen Strand Larsen - but he still sees a way out of trouble for the Eagles.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3x7yv937o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cqgm3x7yv937o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T18:08:47.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/tennis/videos/c6kgrk2jv9z4o?at_medium=rss&at_campaign=rss",
+      "title": "Brilliant Musetti beats Jodar in incredible Davis Cup encounter",
+      "summary": "Lorenzo Musetti gives Italy the advantage in the Davis Cup final by winning a spellbinding match against Rafael Jodar, featuring a host of unbelievable shots.",
+      "url": "https://www.bbc.co.uk/sport/tennis/videos/c6kgrk2jv9z4o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/tennis/videos/c6kgrk2jv9z4o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T18:01:57.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cqrkglmzxzx2o?at_medium=rss&at_campaign=rss",
+      "title": "Bayern keeper Neuer to retire at end of season",
+      "summary": "Injured Bayern Munich goalkeeper Manuel Neuer says he expects to retire at the end of this season.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkglmzxzx2o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cqrkglmzxzx2o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T17:58:44.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/make-it/2026/11/29/relationship-apology-mistakes.html",
+      "title": "I’m a psychologist who studies couples: Stop saying ‘I’m sorry if that upset you’—how to apologize to your partner",
+      "summary": "Psychologist Mark Travers says a good apology is unconditional, comes without justification, centers your partner and is followed by real behavior change.",
+      "url": "https://www.cnbc.com/make-it/2026/11/29/relationship-apology-mistakes.html",
+      "canonicalUrl": "https://www.cnbc.com/make-it/2026/11/29/relationship-apology-mistakes.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-11-29T17:54:57.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/crgj31jyzwgno?at_medium=rss&at_campaign=rss",
+      "title": "Townsend criticises Scotland's lack of effort and physicality",
+      "summary": "Scotland head coach Gregor Townsend bemoans his side's lack of physicality as they finish their Nations Championship campaign with a drab defeat by Argentina at Twickenham.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/crgj31jyzwgno?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/crgj31jyzwgno?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T17:53:16.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/snooker/articles/cm1wrl7e7g30o?at_medium=rss&at_campaign=rss",
+      "title": "'I am here to win' - O'Sullivan targets ninth UK title",
+      "summary": "Ronnie O'Sullivan delivers a statement of intent by advancing past Jack Lisowski 6-4 into the second round of the UK Championship.",
+      "url": "https://www.bbc.co.uk/sport/snooker/articles/cm1wrl7e7g30o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/snooker/articles/cm1wrl7e7g30o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T17:46:22.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=rss&at_campaign=rss",
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=rss&at_campaign=rss",
+      "source": "BBC News · World",
+      "category": "general",
+      "publishedAt": "2026-11-29T17:36:28.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6894d909gn3o?at_medium=rss&at_campaign=rss",
+      "title": "Wasteful, ill-disciplined Sunderland are own worst enemies",
+      "summary": "It never rains but it pours for Sunderland – and that's not just a comment on winter in the north east of England.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6894d909gn3o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/c6894d909gn3o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T17:33:55.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/snooker/articles/cke8r17en52qo?at_medium=rss&at_campaign=rss",
+      "title": "UK Championship match schedule, results & BBC TV coverage",
+      "summary": "The 2026 UK Championship starts on Saturday in York - check out the match schedule, seeds, prize money, previous winners and BBC TV coverage times.",
+      "url": "https://www.bbc.co.uk/sport/snooker/articles/cke8r17en52qo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/snooker/articles/cke8r17en52qo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T17:17:07.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/videos/cqdj12vmg1vxo?at_medium=rss&at_campaign=rss",
+      "title": "A privilege to have 'special' Maddison - De Zerbi",
+      "summary": "Tottenham head coach Roberto De Zerbi praises the performance of James Maddison, who scored twice in their win at Sunderland in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqdj12vmg1vxo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/videos/cqdj12vmg1vxo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T16:54:41.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/videos/c39w9yzx1dj7o?at_medium=rss&at_campaign=rss",
+      "title": "Rose delights in 'remarkable' Bournemouth winning run",
+      "summary": "Bournemouth head coach Marco Rose highlights the \"quality\" and \"togetherness\" of his side in their sixth successive victory in the Premier League, this time defeating Fulham at Craven Cottage.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c39w9yzx1dj7o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/videos/c39w9yzx1dj7o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T16:48:06.000Z"
+    },
+    {
+      "id": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+      "title": "College Board says hackers likely used AI to access student accounts",
+      "summary": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users.",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+      "canonicalUrl": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+      "source": "NPR · Top Stories",
+      "category": "general",
+      "publishedAt": "2026-11-29T16:32:50.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/rugby-union/videos/c670280ryzdjo?at_medium=rss&at_campaign=rss",
+      "title": "Scotland well beaten by Argentina in Nations Championship",
+      "summary": "Watch highlights from Scotland's defeat by Argentina in the Nations Championship.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/videos/c670280ryzdjo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/rugby-union/videos/c670280ryzdjo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T16:08:55.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+      "title": "I&#x2019;m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
+      "summary": "&#x201c;Given my age, I never make a major new purchase without thinking about the future.&#x201d;",
+      "url": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-11-29T16:01:00.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/cricket/articles/cq70212p6rxeo?at_medium=rss&at_campaign=rss",
+      "title": "How fast-moving Crocombe slowed it down to seal series win",
+      "summary": "Henry Crocombe is living a year on fast-forward and by helping England seal a series win over Australia he showed he can take another day in his stride.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cq70212p6rxeo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/cricket/articles/cq70212p6rxeo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T15:45:13.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+      "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who&#x2019;s to blame?",
+      "summary": "&#x201c;Retirement is a financial status, not an age.&#x201d;",
+      "url": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-11-29T15:45:00.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cmvg2r22dpg1o?at_medium=rss&at_campaign=rss",
+      "title": "Dewsbury-Hall is Everton's jewel - but will he ever play for England?",
+      "summary": "Kiernan Dewsbury-Hall was Everton's shining light again but will make an appearance for England?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2r22dpg1o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cmvg2r22dpg1o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T15:43:50.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+      "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+      "summary": "&#x201c;He explained that he wasn&#x2019;t trying to hide the payment, but his former wife lost her job in a medical billing company.&#x201d;",
+      "url": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-11-29T15:15:00.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cqx2xrx3ex90o?at_medium=rss&at_campaign=rss",
+      "title": "'100% sure there was contact' - Bellingham denies diving",
+      "summary": "Jude Bellingham denies diving after he was sent off during Real Madrid's 2-1 defeat by Alaves in La Liga on Saturday.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2xrx3ex90o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cqx2xrx3ex90o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T15:11:52.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=rss&at_campaign=rss",
+      "title": "Police at Man Utd training ground over fan protest",
+      "summary": "Police say the protest at Manchester United's Carrington training ground passed peacefully.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T14:59:24.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/motorsport/articles/c32l5x5wnx2qo?at_medium=rss&at_campaign=rss",
+      "title": "Retiring MotoGP champion Marquez second in final race",
+      "summary": "Retiring MotoGP champion Marc Marquez finishes second behind fellow Spaniard Raul Fernandez in the season-ending Valencia Grand Prix.",
+      "url": "https://www.bbc.co.uk/sport/motorsport/articles/c32l5x5wnx2qo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/motorsport/articles/c32l5x5wnx2qo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T14:57:56.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=rss&at_campaign=rss",
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=rss&at_campaign=rss",
+      "source": "BBC News · World",
+      "category": "general",
+      "publishedAt": "2026-11-29T14:47:03.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+      "title": "Clearing out my parents&#x2019; house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+      "summary": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.",
+      "url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-11-29T14:37:00.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=rss&at_campaign=rss",
+      "title": "Switzerland votes to ease strict arms export rules",
+      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=rss&at_campaign=rss",
+      "source": "BBC News · World",
+      "category": "general",
+      "publishedAt": "2026-11-29T14:09:46.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+      "title": "A stock-market bottom could be forming &#x2014; but the Fed remains a wild card",
+      "summary": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
+      "url": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-11-29T14:00:00.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cv62pzkpdklgo?at_medium=rss&at_campaign=rss",
+      "title": "Who had a game to forget? - player ratings for Everton v Liverpool",
+      "summary": "How Everton and Liverpool's players rated in their Premier League match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv62pzkpdklgo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cv62pzkpdklgo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-11-29T13:53:50.000Z"
+    },
+    {
+      "id": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+      "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
+      "summary": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the evolutio",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+      "source": "ScienceDaily · Top Science",
+      "category": "academic",
+      "publishedAt": "2026-11-29T13:37:04.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/my-friends-play-credit-card-roulette-to-see-who-pays-for-dinner-but-one-winner-still-venmoed-me-afterward-should-i-say-something-0a657eee?mod=mw_rss_topstories",
+      "title": "My friends play &#x2018;credit-card roulette&#x2019; to see who pays for dinner &#x2014; but one &#x2018;winner&#x2019; still Venmoed me afterward. Should I say something?",
+      "summary": "&#x2018;I was stunned! I&#x2019;ve lost my fair share, and won my fair share, and truly believe it all evens out over time.&#x2019;",
+      "url": "https://www.marketwatch.com/story/my-friends-play-credit-card-roulette-to-see-who-pays-for-dinner-but-one-winner-still-venmoed-me-afterward-should-i-say-something-0a657eee?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/my-friends-play-credit-card-roulette-to-see-who-pays-for-dinner-but-one-winner-still-venmoed-me-afterward-should-i-say-something-0a657eee?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-11-29T13:34:00.000Z"
+    },
+    {
+      "id": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+      "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+      "summary": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+      "canonicalUrl": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+      "source": "NPR · Top Stories",
+      "category": "general",
+      "publishedAt": "2026-11-29T13:31:15.000Z"
+    },
     {
       "id": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
       "title": "Netflix's gaming strategy is maturing. Will it pay off?",
@@ -23,24 +703,14 @@
       "publishedAt": "2026-11-29T13:00:01.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=rss&at_campaign=rss",
-      "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
-      "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
-      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=rss&at_campaign=rss",
-      "source": "BBC News · World",
-      "category": "general",
-      "publishedAt": "2026-11-29T12:51:56.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/cricket/articles/c8752qglyp5xo?at_medium=rss&at_campaign=rss",
-      "title": "England hold nerve to seal T20 series victory",
-      "summary": "Henry Crocombe holds his nerve at the death as England beat Australia by seven runs in a thrilling fourth T20 international to clinch the series 3-1 with one match to play.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c8752qglyp5xo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/cricket/articles/c8752qglyp5xo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-29T12:48:26.000Z"
+      "id": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+      "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
+      "summary": "The ice at Mars’ north pole contains far less dust than scientists previously believed, potentially revealing new clues about the planet’s ancient climate. Researchers discovered layers of relatively clean ice separated ",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+      "source": "ScienceDaily · Top Science",
+      "category": "academic",
+      "publishedAt": "2026-11-29T12:55:28.000Z"
     },
     {
       "id": "https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories",
@@ -63,26 +733,6 @@
       "publishedAt": "2026-11-29T12:26:00.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/c60md9v49ldxo?at_medium=rss&at_campaign=rss",
-      "title": "Wales start to bring back feelgood factor in 2026",
-      "summary": "Another year completed for the Welsh men's rugby team who won five Tests out of 12 in 2026.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c60md9v49ldxo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/c60md9v49ldxo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-29T12:24:08.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cwkgry7e4g39o?at_medium=rss&at_campaign=rss",
-      "title": "Bristol Rovers sack Evans after latest home defeat",
-      "summary": "Bristol Rovers part company with manager Steve Evans following a 10th defeat of the season against Tranmere Rovers.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwkgry7e4g39o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cwkgry7e4g39o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-29T12:03:04.000Z"
-    },
-    {
       "id": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
       "title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
       "summary": "The Democratic governor of California — and likely White House hopeful — tried to tackle homelessness. His ambitious agenda moved thousands of people indoors, yet the crisis has gotten worse.",
@@ -93,34 +743,14 @@
       "publishedAt": "2026-11-29T12:00:00.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cwdd1mvgv188o?at_medium=rss&at_campaign=rss",
-      "title": "Arsenal keeper Raya awaits medical clearance to face Man City",
-      "summary": "Arsenal hope David Raya will be fit to face Manchester City as medical staff prepare to test his injured shoulder.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwdd1mvgv188o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cwdd1mvgv188o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-29T11:54:40.000Z"
-    },
-    {
       "id": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
-      "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
-      "summary": "Netanyahu said Saturday night that he was willing to have Eisenkot become prime minister first in a rotation arrangement under a possible unity deal.",
+      "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+      "summary": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences between them.\"",
       "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
       "canonicalUrl": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
       "source": "NPR · Top Stories",
       "category": "general",
       "publishedAt": "2026-11-29T11:46:08.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/boxing/articles/c52e8jj4r3npo?at_medium=rss&at_campaign=rss",
-      "title": "Gallagher targets world title after defeating Todd",
-      "summary": "Tysie Gallagher has her sights set on a world title after retaining her Commonwealth super-bantamweight belt against Cassidy Todd.",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/c52e8jj4r3npo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/boxing/articles/c52e8jj4r3npo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-29T11:45:21.000Z"
     },
     {
       "id": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
@@ -133,6 +763,26 @@
       "publishedAt": "2026-11-29T11:29:44.000Z"
     },
     {
+      "id": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
+      "title": "Black hole collisions may obey a surprisingly simple law of nature",
+      "summary": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, researchers found that the pr",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
+      "source": "ScienceDaily · Top Science",
+      "category": "academic",
+      "publishedAt": "2026-11-29T11:03:12.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=rss&at_campaign=rss",
+      "title": "The Beach Boys co-founder Mike Love dies aged 85",
+      "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=rss&at_campaign=rss",
+      "source": "BBC News · World",
+      "category": "general",
+      "publishedAt": "2026-11-29T10:50:34.000Z"
+    },
+    {
       "id": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
       "title": "5 ways states could expand voting access after Democrats' election gains",
       "summary": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country.",
@@ -141,16 +791,6 @@
       "source": "NPR · Top Stories",
       "category": "general",
       "publishedAt": "2026-11-29T10:00:00.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-      "title": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington",
-      "summary": "Spanish voters head to the polls on Sunday for a snap election that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
-      "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-11-29T09:49:53.000Z"
     },
     {
       "id": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
@@ -163,6 +803,16 @@
       "publishedAt": "2026-11-29T09:38:16.000Z"
     },
     {
+      "id": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
+      "title": "LSD and psilocybin leave surprisingly different marks on the brain",
+      "summary": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain scans in rats, dis",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
+      "source": "ScienceDaily · Top Science",
+      "category": "academic",
+      "publishedAt": "2026-11-29T09:13:43.000Z"
+    },
+    {
       "id": "https://www.bbc.co.uk/sport/tennis/articles/cqlym4j2g7evo?at_medium=rss&at_campaign=rss",
       "title": "GB's Smith ends 'dream' captaincy as likely successor emerges",
       "summary": "Leon Smith looks back at his time as Britain's Davis Cup captain, including their stunning 2015 triumph.",
@@ -171,16 +821,6 @@
       "source": "BBC Sport",
       "category": "sports",
       "publishedAt": "2026-11-29T09:01:32.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/golf/articles/cwlyl97y6yvyo?at_medium=rss&at_campaign=rss",
-      "title": "Von Dellingshausen wins DP World Tour opener",
-      "summary": "Nicolai von Dellingshausen holds off a rally by Nicolai Hojgaard to win the Australian PGA Championship in Sydney.",
-      "url": "https://www.bbc.co.uk/sport/golf/articles/cwlyl97y6yvyo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/golf/articles/cwlyl97y6yvyo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-29T08:49:36.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/rugby-union/articles/cqx2wjpxj3gpo?at_medium=rss&at_campaign=rss",
@@ -195,42 +835,12 @@
     {
       "id": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=rss&at_campaign=rss",
       "title": "Why Spain's election is so important",
-      "summary": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+      "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
       "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=rss&at_campaign=rss",
       "canonicalUrl": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=rss&at_campaign=rss",
       "source": "BBC News · World",
       "category": "general",
       "publishedAt": "2026-11-29T08:41:47.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=rss&at_campaign=rss",
-      "title": "Spaniards vote in general election with PM Sanchez in tight race",
-      "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
-      "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=rss&at_campaign=rss",
-      "source": "BBC News · World",
-      "category": "general",
-      "publishedAt": "2026-11-29T08:04:28.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c9e85715my6zo?at_medium=rss&at_campaign=rss",
-      "title": "Who am I? Plus today's other quizzes",
-      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9e85715my6zo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/c9e85715my6zo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-29T07:39:57.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c60md827w38mo?at_medium=rss&at_campaign=rss",
-      "title": "Why counter-attacks will be crucial for Man City against Arsenal - Pulis",
-      "summary": "BBC Sport columnist Tony Pulis explains what Arsenal and Manchester City do without the ball could decide Sunday's clash of the Premier League giants.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c60md827w38mo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/c60md827w38mo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-29T06:51:26.000Z"
     },
     {
       "id": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
@@ -241,16 +851,6 @@
       "source": "NPR · Top Stories",
       "category": "general",
       "publishedAt": "2026-11-29T06:29:30.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=rss&at_campaign=rss",
-      "title": "Arsenal v Man City: The title showdown that probably doesn't matter",
-      "summary": "Arsenal and Manchester City face each other in a title showdown which may end up being meaningless.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-29T06:25:57.000Z"
     },
     {
       "id": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
@@ -273,6 +873,16 @@
       "publishedAt": "2026-11-29T06:00:02.000Z"
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=rss&at_campaign=rss",
+      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+      "summary": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
+      "url": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=rss&at_campaign=rss",
+      "source": "BBC News · World",
+      "category": "general",
+      "publishedAt": "2026-11-29T05:44:25.000Z"
+    },
+    {
       "id": "https://www.bbc.co.uk/sport/football/articles/cqx2wr4mx1v2o?at_medium=rss&at_campaign=rss",
       "title": "Will Wilkinson's story lead her to a sixth World Cup - and a first for Wales?",
       "summary": "The remarkable story of Rhian Wilkinson, the Wales head coach who is hoping to lead the land of her mother to a first Women's World Cup.",
@@ -281,16 +891,6 @@
       "source": "BBC Sport",
       "category": "sports",
       "publishedAt": "2026-11-29T04:32:31.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/ice-hockey/articles/cq98x7933rjlo?at_medium=rss&at_campaign=rss",
-      "title": "From schoolboy Devil to the Australian SAS",
-      "summary": "Now retired after decades with the Australian army and police, Bleddyn Davies is proud to have been Cardiff Devils' first Welsh player.",
-      "url": "https://www.bbc.co.uk/sport/ice-hockey/articles/cq98x7933rjlo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/ice-hockey/articles/cq98x7933rjlo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-29T04:19:49.000Z"
     },
     {
       "id": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
@@ -341,6 +941,16 @@
       "source": "NPR · Top Stories",
       "category": "general",
       "publishedAt": "2026-11-29T02:03:19.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=rss&at_campaign=rss",
+      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+      "summary": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.",
+      "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=rss&at_campaign=rss",
+      "source": "BBC News · World",
+      "category": "general",
+      "publishedAt": "2026-11-29T02:00:28.000Z"
     },
     {
       "id": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
@@ -413,16 +1023,6 @@
       "publishedAt": "2026-11-28T23:51:04.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/boxing/articles/c60md4xz4r0eo?at_medium=rss&at_campaign=rss",
-      "title": "Kabayel stops injured Hysa to retain heavyweight title",
-      "summary": "Agit Kabayel retains his WBC heavyweight world title with a bizarre second-round stoppage of Nelson Hysa - who appeared to injure his elbow - in Dusseldorf.",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/c60md4xz4r0eo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/boxing/articles/c60md4xz4r0eo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-28T23:28:16.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/rugby-union/articles/cw987dn72d81o?at_medium=rss&at_campaign=rss",
       "title": "Gloucester-Hartpury bounce back for first PWR win",
       "summary": "Gloucester-Hartpury edge past Loughborough Lightning for their first win of the Premiership Women's Rugby season, while Bristol Bears and Trailfinders maintain their winning starts.",
@@ -443,86 +1043,6 @@
       "publishedAt": "2026-11-28T23:14:55.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/darts/articles/ck1ewd49xvw5o?at_medium=rss&at_campaign=rss",
-      "title": "Humphries knocked out of Players Championship",
-      "summary": "Luke Humphries is narrowly beaten by Jonny Clayton and exits the Players Championship in the last 16.",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/ck1ewd49xvw5o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/darts/articles/ck1ewd49xvw5o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-28T22:49:55.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/snooker/articles/cke8r17en52qo?at_medium=rss&at_campaign=rss",
-      "title": "UK Championship match schedule, seeds & BBC TV coverage",
-      "summary": "The 2026 UK Championship starts on Saturday in York - check out the match schedule, seeds, prize money, previous winners and BBC TV coverage times.",
-      "url": "https://www.bbc.co.uk/sport/snooker/articles/cke8r17en52qo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/snooker/articles/cke8r17en52qo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-28T22:35:24.000Z"
-    },
-    {
-      "id": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
-      "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
-      "summary": "After a stormy weather forecast forced city officials to delay the Thanksgiving Day parade, donors big and small stepped in to help student musicians afford to stay on and perform.",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
-      "canonicalUrl": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
-      "source": "NPR · Top Stories",
-      "category": "general",
-      "publishedAt": "2026-11-28T22:30:32.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cmwy5ngvg090o?at_medium=rss&at_campaign=rss",
-      "title": "La Liga condemns racist abuse of Williams brothers",
-      "summary": "Brothers Nico and Inaki Williams are allegedly racially abused during Athletic Club's 4-3 win at Malaga.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy5ngvg090o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cmwy5ngvg090o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-28T22:30:30.000Z"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
-      "title": "&#x2018;I&#x2019;ve been a stay-at-home mom&#x2019;: I&#x2019;m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
-      "summary": "&#x201c;Our financial and healthcare situation has become increasingly concerning.&#x201d;",
-      "url": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-11-28T22:30:00.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/articles/c6dj1z2m8pvro?at_medium=rss&at_campaign=rss",
-      "title": "Slaughtneil 'dug deep into their souls' for victory",
-      "summary": "Slaughtneil manager Paul McCormack says his side \"dug deep into their souls\" in victory over Portaferry in the Ulster Club hurling final.",
-      "url": "https://www.bbc.co.uk/sport/articles/c6dj1z2m8pvro?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/articles/c6dj1z2m8pvro?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-28T22:24:34.000Z"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
-      "title": "I&#x2019;m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
-      "summary": "&#x201c;We have a house worth $450,000. Our combined annual income is $125,000.&#x201d;",
-      "url": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-11-28T22:15:00.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/cm4gn96zpv81o?at_medium=rss&at_campaign=rss",
-      "title": "'Sundays have been pretty rubbish' - Russell eyes Qatar win from pole",
-      "summary": "George Russell admits his race performances have been \"pretty rubbish\" and he \"needs to try and convert\" his Qatar Grand Prix pole position into victory.",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cm4gn96zpv81o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/formula1/articles/cm4gn96zpv81o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-28T22:13:20.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/rugby-union/articles/cwj3ky8e8yygo?at_medium=rss&at_campaign=rss",
       "title": "Botham breaks world Test match tackle record",
       "summary": "The record caps a remarkable month for the Wales flanker after beating New Zealand and becoming a father.",
@@ -531,26 +1051,6 @@
       "source": "BBC Sport",
       "category": "sports",
       "publishedAt": "2026-11-28T22:03:16.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/crq8le31gj98o?at_medium=rss&at_campaign=rss",
-      "title": "England's inability to switch attack tracks exposed by savvy All Blacks",
-      "summary": "Up against some wild conditions and a determined and canny All Blacks side, England looked one-dimensional in defeat.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/crq8le31gj98o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/crq8le31gj98o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-28T21:27:40.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c6jre5ypznleo?at_medium=rss&at_campaign=rss",
-      "title": "Chelsea eye Estevao swap with Barca - Sunday's gossip",
-      "summary": "Chelsea want to swap Estevao Willian for Barcelona's Fermin Lopez, Aston Villa might terminate Alejandro Garnacho's loan, Fulham are trying to hold on to Calvin Bassey, plus more.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6jre5ypznleo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/c6jre5ypznleo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-28T21:26:08.000Z"
     },
     {
       "id": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
@@ -583,36 +1083,6 @@
       "publishedAt": "2026-11-28T20:00:15.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/videos/cq5y1pn7j72ro?at_medium=rss&at_campaign=rss",
-      "title": "Longstaff scores twice as Leeds stay in hunt for Europe",
-      "summary": "Sean Longstaff scores two goals and sets up another as Leeds United cruises past Coventry City to boost their hopes of playing European football next season.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq5y1pn7j72ro?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/videos/cq5y1pn7j72ro?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-28T20:00:12.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o?at_medium=rss&at_campaign=rss",
-      "title": "Ipswich and Villa extend winless runs with draw",
-      "summary": "Ipswich hold Aston Villa to a draw in their Premier League clash, leaving the Tractor Boys six games without a win while Villa have yet to take victory in seven.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-28T20:00:03.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cw05399rqzqvo?at_medium=rss&at_campaign=rss",
-      "title": "Lens striker Sima scores five goals in 38 minutes",
-      "summary": "Abdallah Sima becomes the first player to score five goals in a game in Europe’s big five leagues since 2018 as Lens beat Angers in Ligue 1.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw05399rqzqvo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cw05399rqzqvo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-28T19:56:58.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=rss&at_campaign=rss",
       "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
       "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
@@ -623,16 +1093,6 @@
       "publishedAt": "2026-11-28T19:54:16.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=rss&at_campaign=rss",
-      "title": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
-      "summary": "Brentford have set their sights on Europe after ending 89-year wait for away victory against Manchester United.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-28T19:39:15.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=rss&at_campaign=rss",
       "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
       "summary": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?",
@@ -641,16 +1101,6 @@
       "source": "BBC Sport",
       "category": "sports",
       "publishedAt": "2026-11-28T19:36:59.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/rugby-union/videos/ckedq55jq8y3o?at_medium=rss&at_campaign=rss",
-      "title": "New Zealand produce fine display to dispatch sloppy England",
-      "summary": "New Zealand exact revenge on England for their previous defeat in the Nations Championship with a convincing 26-8 victory at Allianz Stadium.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/videos/ckedq55jq8y3o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/rugby-union/videos/ckedq55jq8y3o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-28T19:15:31.000Z"
     },
     {
       "id": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
@@ -673,26 +1123,6 @@
       "publishedAt": "2026-11-28T18:51:44.000Z"
     },
     {
-      "id": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
-      "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who&#x2019;s right?",
-      "summary": "&#x201c;We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.&#x201d;",
-      "url": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-11-28T18:15:00.000Z"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-      "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who&#x2019;s to blame?",
-      "summary": "&#x201c;Retirement is a financial status, not an age.&#x201d;",
-      "url": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-11-28T18:03:00.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=rss&at_campaign=rss",
       "title": "Argentina's bid to stop Falklands oil drilling rejected",
       "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
@@ -701,36 +1131,6 @@
       "source": "BBC News · World",
       "category": "general",
       "publishedAt": "2026-11-28T18:01:05.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/videos/cmlyd70nd775o?at_medium=rss&at_campaign=rss",
-      "title": "Difficult to be positive after Brentford loss - Pochettino",
-      "summary": "Manchester United Mauricio Pochettino says it is \"difficult to be positive\" after their four-goal home thrashing at the hands of Brentford, but that \"it is only a matter of time\" before things improve for the club.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmlyd70nd775o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/videos/cmlyd70nd775o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-28T17:42:12.000Z"
-    },
-    {
-      "id": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
-      "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
-      "summary": "U.S. Army officials called the controlled detonation of roughly five tons of explosive lead azide on Wednesday a success. But some have criticized the Army for a lack of transparency.",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
-      "canonicalUrl": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
-      "source": "NPR · Top Stories",
-      "category": "general",
-      "publishedAt": "2026-11-28T17:32:26.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/videos/cwdr1k85kgexo?at_medium=rss&at_campaign=rss",
-      "title": "Europe-chasing Leeds can 'dream big' - Farke",
-      "summary": "Leeds United manager Daniel Farke post match reaction as his side got a strong three goal win to keep in the hunt for European football for the first time since 2003.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cwdr1k85kgexo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/videos/cwdr1k85kgexo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-28T17:23:45.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=rss&at_campaign=rss",
@@ -743,16 +1143,6 @@
       "publishedAt": "2026-11-28T16:53:20.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/american-football/videos/c69vw7dyr9v3o?at_medium=rss&at_campaign=rss",
-      "title": "Steelers overcome Rodgers drama with win over Broncos",
-      "summary": "Pittsburgh Steelers score 27 points to beat a toothless Denver Broncos side, following a drama-filled week during which they released starting quarterback Aaron Rodgers after publically criticising the franchise.",
-      "url": "https://www.bbc.co.uk/sport/american-football/videos/c69vw7dyr9v3o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/american-football/videos/c69vw7dyr9v3o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-28T16:32:33.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=rss&at_campaign=rss",
       "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
       "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
@@ -761,56 +1151,6 @@
       "source": "BBC News · World",
       "category": "general",
       "publishedAt": "2026-11-28T16:18:58.000Z"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-      "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-      "summary": "Why did a futurist with Huang&#x2019;s prescient vision build a company where all roads lead to him?",
-      "url": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-11-28T16:00:00.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/rugby-union/videos/cw987djzvdmjo?at_medium=rss&at_campaign=rss",
-      "title": "Wales 40-10 Japan - highlights",
-      "summary": "Watch the best of the action as Wales round off their Nations Championship campaign with a 40-10 win against Japan.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/videos/cw987djzvdmjo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/rugby-union/videos/cw987djzvdmjo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-28T15:53:51.000Z"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-      "title": "I&#x2019;ve been married for 58 years. It&#x2019;s &#x2018;our&#x2019; money, not &#x2018;his&#x2019; and &#x2018;hers.&#x2019; Why do so many couples keep their finances separate?",
-      "summary": "&#x201c;My wife stopped working outside the home in 1970.&#x201d;",
-      "url": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-11-28T15:30:00.000Z"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-      "title": "I&#x2019;m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-      "summary": "&#x201c;Given my age, I never make a major new purchase without thinking about the future.&#x201d;",
-      "url": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-11-28T15:00:00.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/tennis/videos/cmp3vqkkyvd7o?at_medium=rss&at_campaign=rss",
-      "title": "Alcaraz sends Spain into Davis Cup final with dominant win against Fery",
-      "summary": "Carlos Alcaraz produces a dominant victory against Great Britain's Arthur Fery to send Spain into the final of the Davis Cup.",
-      "url": "https://www.bbc.co.uk/sport/tennis/videos/cmp3vqkkyvd7o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/tennis/videos/cmp3vqkkyvd7o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-28T14:51:07.000Z"
     },
     {
       "id": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
@@ -823,36 +1163,6 @@
       "publishedAt": "2026-11-28T14:34:57.000Z"
     },
     {
-      "id": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-      "summary": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
-      "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-11-28T14:34:51.000Z"
-    },
-    {
-      "id": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
-      "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
-      "summary": "U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning. Several countries and the E.U. would not accept a final proposal without this.",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
-      "canonicalUrl": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
-      "source": "NPR · Top Stories",
-      "category": "general",
-      "publishedAt": "2026-11-28T14:28:45.000Z"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
-      "title": "What&#x2019;s the most tax-efficient way to donate to charity?",
-      "summary": "How to make your donations beneficial for both you and the recipient",
-      "url": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-11-28T14:27:00.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=rss&at_campaign=rss",
       "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
       "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
@@ -861,16 +1171,6 @@
       "source": "BBC News · World",
       "category": "general",
       "publishedAt": "2026-11-28T14:10:01.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
-      "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
-      "summary": "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.",
-      "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-11-28T14:06:43.000Z"
     },
     {
       "id": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
@@ -901,306 +1201,6 @@
       "source": "ScienceDaily · Top Science",
       "category": "academic",
       "publishedAt": "2026-11-28T13:44:12.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/tennis/videos/cq98xepg73pyo?at_medium=rss&at_campaign=rss",
-      "title": "Jodar beats Norrie to give Spain lead in Davis Cup",
-      "summary": "Rafael Jodar beats Cameron Norrie in the opening match of Great Britain's Davis Cup semi final against Spain.",
-      "url": "https://www.bbc.co.uk/sport/tennis/videos/cq98xepg73pyo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/tennis/videos/cq98xepg73pyo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-28T13:35:01.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html",
-      "title": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
-      "summary": "Many Americans use a smartwatch or fitness tracker to collect their health data, and doctors say the devices are increasingly becoming part of annual checkups.",
-      "url": "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html",
-      "canonicalUrl": "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-11-28T13:00:02.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=rss&at_campaign=rss",
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=rss&at_campaign=rss",
-      "source": "BBC News · World",
-      "category": "general",
-      "publishedAt": "2026-11-28T11:35:34.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=rss&at_campaign=rss",
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=rss&at_campaign=rss",
-      "source": "BBC News · World",
-      "category": "general",
-      "publishedAt": "2026-11-28T10:34:58.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cjzx97dz149qo?at_medium=rss&at_campaign=rss",
-      "title": "Ranking the Premier League's ultimate free-kick specialists",
-      "summary": "Who are the greatest free-kick specialists in Premier League history? BBC Sport delves into the stats and ranks the top 10.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjzx97dz149qo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cjzx97dz149qo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-28T08:14:24.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=rss&at_campaign=rss",
-      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-      "summary": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
-      "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=rss&at_campaign=rss",
-      "source": "BBC News · World",
-      "category": "general",
-      "publishedAt": "2026-11-28T07:31:14.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=rss&at_campaign=rss",
-      "title": "How a football team rebuilt after 19 players died in plane crash",
-      "summary": "How a Brazilian football team rose again after a plane crash that killed most of their players and staff on the way to what should have been the biggest match of their lives.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-28T06:30:34.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/articles/c61wrqxgyd2no?at_medium=rss&at_campaign=rss",
-      "title": "Are these three brothers British skiing's next family dynasty?",
-      "summary": "With their Olympian mum and ski instructor dad as their coaches, Freddy, Zak and Luca Carrick-Smith are tipped as British skiing's next big things.",
-      "url": "https://www.bbc.co.uk/sport/articles/c61wrqxgyd2no?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/articles/c61wrqxgyd2no?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-28T06:17:50.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-      "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-      "summary": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC.",
-      "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-11-28T06:00:01.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
-      "title": "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO",
-      "summary": "Dangote Refinery’s IPO could value the company at about $47 billion, in what is expected to be Africa’s biggest stock market listing.",
-      "url": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-11-28T06:00:01.000Z"
-    },
-    {
-      "id": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
-      "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
-      "summary": "The world’s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador’s cooler coastline, where researchers have recorded unprecedented nesting activity and promising hatching",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
-      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
-      "source": "ScienceDaily · Top Science",
-      "category": "academic",
-      "publishedAt": "2026-11-28T04:03:17.000Z"
-    },
-    {
-      "id": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
-      "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
-      "summary": "Astronomers have discovered an extraordinarily primitive galaxy from 13 billion years ago that may carry the chemical fingerprints of the universe’s first stars. The discovery could solve a decades-old mystery surroundin",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
-      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
-      "source": "ScienceDaily · Top Science",
-      "category": "academic",
-      "publishedAt": "2026-11-28T01:30:16.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=rss&at_campaign=rss",
-      "title": "Nigeria's acting legend who was loved across Africa and beyond",
-      "summary": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=rss&at_campaign=rss",
-      "source": "BBC News · World",
-      "category": "general",
-      "publishedAt": "2026-11-28T01:20:35.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=rss&at_campaign=rss",
-      "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
-      "summary": "A new Bollywood flim spotlights the remarkable life of dancer and singer Vithabhai Narayangaonkar.",
-      "url": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=rss&at_campaign=rss",
-      "source": "BBC News · World",
-      "category": "general",
-      "publishedAt": "2026-11-28T00:50:11.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/videos/cq3dgpj5xn0do?at_medium=rss&at_campaign=rss",
-      "title": "Chelsea must stick together in 'difficult moment' - Alonso",
-      "summary": "Chelsea manager Xabi Alonso's calls for togetherness after his side fall to a third defeat in a row against a Nottingham Forest side that has struggled for form this season in the Premier League.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgpj5xn0do?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/videos/cq3dgpj5xn0do?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-27T22:45:22.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/rugby-union/videos/c83vg3vd4yryo?at_medium=rss&at_campaign=rss",
-      "title": "Watch: Ireland recover to beat Australia in London",
-      "summary": "Watch the highlights as Ireland score five tries to beat Australia 38-14 and finish fifth in the inaugural Nations Championship.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/videos/c83vg3vd4yryo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/rugby-union/videos/c83vg3vd4yryo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-27T22:43:33.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/videos/cm0qjlq19qw3o?at_medium=rss&at_campaign=rss",
-      "title": "Bremen fight back to earn draw in six-goal thriller",
-      "summary": "Bundesliga bottom side Borussia M'gladbach miss out on a much needed three points after surrendering a 3-1 lead at Werder Bremen.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm0qjlq19qw3o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/videos/cm0qjlq19qw3o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-27T22:37:16.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/videos/cm5y10n8e737o?at_medium=rss&at_campaign=rss",
-      "title": "Gibbs-White scores twice as Forest beat struggling Chelsea",
-      "summary": "Igor Jesus' stunning volley and two goals from Morgan Gibbs-White help Nottingham Forest beat a struggling Chelsea side, who lose their third Premier League game in a row.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm5y10n8e737o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/videos/cm5y10n8e737o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-11-27T22:30:22.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
-      "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-      "summary": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.",
-      "url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-11-27T22:00:57.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html",
-      "title": "Jensen Huang's return did little to ease AI jitters. We used the weakness to buy",
-      "summary": "Jensen Huang's return sparked a fleeting AI rally, but persistent market volatility gave us another opportunity to put cash to work.",
-      "url": "https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html",
-      "canonicalUrl": "https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-11-27T18:46:20.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
-      "title": "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
-      "summary": "SpaceX shares jumped in trading Friday after Elon Musk said on X that he would donate shares to American children every year.",
-      "url": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-11-27T18:24:06.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html",
-      "title": "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
-      "summary": "Budget carrier Norse Atlantic filed for bankruptcy Friday, saying it failed to secure funding after soaring fuel costs strained the company's operations.",
-      "url": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-11-27T18:20:32.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=rss&at_campaign=rss",
-      "title": "Severe Thanksgiving storms leave roads flooded and trees fallen",
-      "summary": "Hundreds of thousands of people were without power after severe weather hit both coasts of the United States during the Thanksgiving holiday.",
-      "url": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=rss&at_campaign=rss",
-      "source": "BBC News · World",
-      "category": "general",
-      "publishedAt": "2026-11-27T16:46:47.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
-      "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
-      "summary": "AI shopping agents from OpenAI, Meta, Google and Instinct promise to help users shop, but they're hitting roadblocks at Amazon and other retailers.",
-      "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-11-27T16:43:14.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/make-it/2026/11/27/durable-goods-reliability-cars-appliances-tvs.html",
-      "title": "It’s not just you: Durable goods are getting less reliable, from sputtering cars to glitching smart TVs",
-      "summary": "A wide swath of consumer products are becoming less reliable and durable, even as their prices rise, research shows.",
-      "url": "https://www.cnbc.com/make-it/2026/11/27/durable-goods-reliability-cars-appliances-tvs.html",
-      "canonicalUrl": "https://www.cnbc.com/make-it/2026/11/27/durable-goods-reliability-cars-appliances-tvs.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-11-27T16:08:10.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
-      "title": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
-      "summary": "President Donald Trump on Thursday deemed the latest gross domestic product revision a mistake, claiming that it should be \"immediately investigated.\"",
-      "url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-11-27T15:52:00.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/make-it/2026/11/27/the-traitors-ends-with-246300-prize-heres-how-much-goes-to-taxes.html",
-      "title": "'The Traitors' ended with a $246,300 prize—here's who won and what they told us about spending it",
-      "summary": "Winning prize money can come with some big financial decisions, including how much to set aside for taxes.",
-      "url": "https://www.cnbc.com/make-it/2026/11/27/the-traitors-ends-with-246300-prize-heres-how-much-goes-to-taxes.html",
-      "canonicalUrl": "https://www.cnbc.com/make-it/2026/11/27/the-traitors-ends-with-246300-prize-heres-how-much-goes-to-taxes.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-11-27T15:49:29.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/11/27/eu-budget-2028-2034-deadlock.html",
-      "title": "EU leaders fail to break $1.7 trillion budget deadlock as political pressure mounts",
-      "summary": "EU leaders failed to break a deadlock over the bloc’s budget, with talks set to resume in December as a key deadline looms.",
-      "url": "https://www.cnbc.com/2026/11/27/eu-budget-2028-2034-deadlock.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/11/27/eu-budget-2028-2034-deadlock.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-11-27T14:12:55.000Z"
-    },
-    {
-      "id": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around",
-      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "canonicalUrl": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "source": "The Verge · AI",
-      "category": "ai",
-      "publishedAt": "2026-11-27T14:00:00.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-      "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-      "summary": "The November sell-off has so far pushed the S&P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession.",
-      "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-11-27T13:21:56.000Z"
     }
   ],
   "sourceHealth": [
@@ -1231,7 +1231,7 @@
     {
       "name": "BBC Sport",
       "ok": true,
-      "itemCount": 56,
+      "itemCount": 68,
       "error": null
     },
     {
@@ -1255,7 +1255,7 @@
     {
       "name": "BBC News · World",
       "ok": true,
-      "itemCount": 21,
+      "itemCount": 27,
       "error": null
     },
     {
