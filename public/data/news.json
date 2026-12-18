@@ -1,7 +1,867 @@
 {
-  "generatedAt": "2026-12-18T10:31:34.357Z",
+  "generatedAt": "2026-12-18T20:30:37.752Z",
   "stale": false,
   "items": [
+    {
+      "id": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T20:27:28.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=rss&at_campaign=rss",
+      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+      "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=rss&at_campaign=rss",
+      "source": "BBC News · World",
+      "category": "general",
+      "publishedAt": "2026-12-18T20:23:54.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=rss&at_campaign=rss",
+      "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
+      "summary": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-18T20:14:31.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "summary": "Iran's Revolutionary Guards Navy on Wednesday declared a \"new phase\" of management of the strategically vital Strait of Hormuz.",
+      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T20:06:55.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=rss&at_campaign=rss",
+      "title": "World Darts Championship schedule and results",
+      "summary": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-18T20:04:30.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+      "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+      "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
+      "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T19:58:58.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=rss&at_campaign=rss",
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=rss&at_campaign=rss",
+      "source": "BBC News · World",
+      "category": "general",
+      "publishedAt": "2026-12-18T19:57:35.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=rss&at_campaign=rss",
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=rss&at_campaign=rss",
+      "source": "BBC News · World",
+      "category": "general",
+      "publishedAt": "2026-12-18T19:55:02.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T19:54:20.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=rss&at_campaign=rss",
+      "title": "A day later, England show glimpses of new era",
+      "summary": "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-18T19:41:25.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+      "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+      "canonicalUrl": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T19:31:31.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+      "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+      "summary": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
+      "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T19:25:48.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+      "title": "Google launches Gemini Helium AI model that can cut coding costs",
+      "summary": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
+      "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T19:20:57.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=rss&at_campaign=rss",
+      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+      "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=rss&at_campaign=rss",
+      "source": "BBC News · World",
+      "category": "general",
+      "publishedAt": "2026-12-18T19:09:26.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+      "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+      "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
+      "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T19:01:45.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/equestrian/articles/cr78289l533go?at_medium=rss&at_campaign=rss",
+      "title": "Dujardin secures double triumph in London",
+      "summary": "Three-time Olympic champion Charlotte Dujardin makes it two wins in two days as she rides Brave Heart to victory in the dressage World Cup freestyle event at the London International Horse Show.",
+      "url": "https://www.bbc.co.uk/sport/equestrian/articles/cr78289l533go?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/equestrian/articles/cr78289l533go?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-18T18:45:50.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+      "summary": "The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.",
+      "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T18:38:32.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
+      "title": "Warren Buffett&#x2019;s will is full of information &#x2014; but is it too much information?",
+      "summary": "When you&#x2019;re planning for yourself, you might choose a trust instead to protect your heirs.",
+      "url": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-12-18T18:37:00.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=rss&at_campaign=rss",
+      "title": "Debutant Coates, 20, beats two-time winner Wright",
+      "summary": "Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-18T18:26:35.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+      "summary": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+      "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T18:25:00.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
+      "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+      "summary": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they&#x2019;re working out how to make money doing it.",
+      "url": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-12-18T18:25:00.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
+      "title": "My best friend paused paying off her $61,000 in student loans for years. Here&#x2019;s what experts say she should do.",
+      "summary": "We know it&#x2019;s scary, but recent changes to federal loans mean now is the time to check on your repayment plan &#x2014; no matter how long it&#x2019;s been",
+      "url": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-12-18T18:24:00.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=rss&at_campaign=rss",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=rss&at_campaign=rss",
+      "source": "BBC News · World",
+      "category": "general",
+      "publishedAt": "2026-12-18T18:22:59.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+      "title": "Are you wealthy for your age? Here&#x2019;s the net worth that puts you in the top 10% for your age group.",
+      "summary": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
+      "url": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-12-18T18:18:00.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
+      "title": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
+      "summary": "Financials have gone nowhere for a year. Pollyanna would see that glass as half full.",
+      "url": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T18:15:23.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+      "title": "We traveled to Italy on a Social Security budget &#x2014; and saved hundreds using AI",
+      "summary": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
+      "url": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-12-18T18:14:00.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "summary": "&#x201c;I cannot get my head around spending.&#x201d;",
+      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-12-18T18:00:00.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/equestrian/videos/cj62p2lv31k4o?at_medium=rss&at_campaign=rss",
+      "title": "Dujardin wins record seventh London dressage title",
+      "summary": "Charlotte Dujardin claims a record-breaking seventh dressage World Cup Grand Prix freestyle title at the London International Horse Show.",
+      "url": "https://www.bbc.co.uk/sport/equestrian/videos/cj62p2lv31k4o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/equestrian/videos/cj62p2lv31k4o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-18T17:55:02.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories",
+      "title": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
+      "summary": "Bonds have shined since the stock market has tumbled from its early October high",
+      "url": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-12-18T17:51:00.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+      "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+      "summary": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
+      "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T17:50:23.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
+      "title": "Here&#x2019;s the setup for tech stocks to rally through the end of the year",
+      "summary": "Also in Weekend Reads: IRA rules, tumbling bitcoin and gold, and advice from the Moneyist.",
+      "url": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-12-18T17:44:00.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o?at_medium=rss&at_campaign=rss",
+      "title": "Middlesex & Cornish guilty of conduct breaches against female staff",
+      "summary": "Middlesex and former club chief executive Andrew Cornish are found guilty of ECB conduct breaches towards female staff.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-18T17:41:19.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=rss&at_campaign=rss",
+      "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
+      "summary": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-18T17:19:03.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "title": "&#x2018;My wife thinks I&#x2019;d be foolish to give him money&#x2019;: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "summary": "&#x201c;He&#x2019;s promised to pay me back in full by the end of March.&#x201d;",
+      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-12-18T17:15:00.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
+      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T17:11:02.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=rss&at_campaign=rss",
+      "title": "Why Arsenal spent £850k to make Cushing head coach",
+      "summary": "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.",
+      "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-18T17:00:07.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/iplayer/episode/m0036nkn?at_medium=rss&at_campaign=rss",
+      "title": "The Chequered Flag Podcast",
+      "summary": "The Chequered Flag team look back on a historic 2026 Formula 1 season.",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0036nkn?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/iplayer/episode/m0036nkn?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-18T17:00:00.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html",
+      "title": "We're buying again in a market still oversold even after Thursday's incredible rally",
+      "summary": "We first started putting money to work when the market tipped into oversold on Tuesday.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html",
+      "canonicalUrl": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T16:59:15.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "title": "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
+      "summary": "&#x201c;I&#x2019;m referring to banks and other institutions being cyber attacked, not me being scammed personally.&#x201d;",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-12-18T16:56:00.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=rss&at_campaign=rss",
+      "title": "Football regulator opens investigation into Hull City",
+      "summary": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-18T16:40:25.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/videos/cmlydy6k1512o?at_medium=rss&at_campaign=rss",
+      "title": "'Irritated and angry' - Frank's notes reveal player welfare worries",
+      "summary": "Crystal Palace manager Thomas Frank says he got \"irritated and angry\" when seeing his side's fixture schedule after they reached the semi-finals of the EFL Cup, bringing notes to highlight the issue of player welfare.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmlydy6k1512o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/videos/cmlydy6k1512o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-18T16:35:49.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=rss&at_campaign=rss",
+      "title": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
+      "summary": "Thomas Frank says he is \"irritated and angry\" about Crystal Palace's upcoming schedule as the manager arrives at Friday's news conference armed with sheets of A4 paper to highlight player welfare issues.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-18T16:30:08.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=rss&at_campaign=rss",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=rss&at_campaign=rss",
+      "source": "BBC News · World",
+      "category": "general",
+      "publishedAt": "2026-12-18T16:25:48.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=rss&at_campaign=rss",
+      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+      "summary": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
+      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=rss&at_campaign=rss",
+      "source": "BBC News · World",
+      "category": "general",
+      "publishedAt": "2026-12-18T16:24:32.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+      "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+      "summary": "Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.",
+      "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T15:57:44.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
+      "title": "Family offices butt heads as they try to boost headcount",
+      "summary": "As banks slim down, personal investment firms of the ultra-wealthy are continuing to hire and pay existing staff more.",
+      "url": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T15:54:28.000Z"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+      "summary": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+      "canonicalUrl": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+      "source": "NPR · Top Stories",
+      "category": "general",
+      "publishedAt": "2026-12-18T15:53:15.000Z"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+      "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+      "summary": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+      "canonicalUrl": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+      "source": "NPR · Top Stories",
+      "category": "general",
+      "publishedAt": "2026-12-18T15:52:14.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=rss&at_campaign=rss",
+      "title": "German states back commission to assess possible ban on far-right AfD",
+      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=rss&at_campaign=rss",
+      "source": "BBC News · World",
+      "category": "general",
+      "publishedAt": "2026-12-18T15:51:58.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=rss&at_campaign=rss",
+      "title": "Superb England take charge of first Test in SA",
+      "summary": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-18T15:48:04.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html",
+      "title": "Inside the intensive training NFL players endure — for second careers in broadcasting",
+      "summary": "Media companies pay big money to add star athletes to their broadcast booths. But there's a growing industry to train lesser-known athletes for such roles.",
+      "url": "https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T15:41:19.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c68949w3gvqdo?at_medium=rss&at_campaign=rss",
+      "title": "NIFL concerned by possible 'protests and blockades' before Linfield v Cliftonville",
+      "summary": "The Northern Ireland Football League (NIFL) says it will do \"everything within in its power to protect public safety\" and ensure there is no disorder surrounding Saturday's Irish Premiership game between Linfield and Cli",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c68949w3gvqdo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/c68949w3gvqdo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-18T15:27:04.000Z"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+      "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+      "summary": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+      "canonicalUrl": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+      "source": "NPR · Top Stories",
+      "category": "general",
+      "publishedAt": "2026-12-18T15:26:52.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+      "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
+      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T15:21:21.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
+      "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T15:15:23.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
+      "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+      "summary": "Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight.",
+      "url": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T15:08:54.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+      "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+      "summary": "Shares could pop despite expiring lock-ups and hedge fund dumping.",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T15:00:53.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=rss&at_campaign=rss",
+      "title": "US man who faced nine execution dates told by judge he can walk free from court",
+      "summary": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=rss&at_campaign=rss",
+      "source": "BBC News · World",
+      "category": "general",
+      "publishedAt": "2026-12-18T14:43:54.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
+      "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
+      "summary": "Copper has been the metals market's artificial intelligence boom trade. The good times are over, and may not return in 2027, price forecasters say.",
+      "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T14:32:46.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=rss&at_campaign=rss",
+      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+      "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
+      "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=rss&at_campaign=rss",
+      "source": "BBC News · World",
+      "category": "general",
+      "publishedAt": "2026-12-18T14:21:37.000Z"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+      "summary": "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today.",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+      "canonicalUrl": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+      "source": "NPR · Top Stories",
+      "category": "general",
+      "publishedAt": "2026-12-18T14:15:36.000Z"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
+      "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
+      "summary": "Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone.",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
+      "canonicalUrl": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
+      "source": "NPR · Top Stories",
+      "category": "general",
+      "publishedAt": "2026-12-18T14:01:47.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/cvy0erd79713o?at_medium=rss&at_campaign=rss",
+      "title": "England full-back Furbank out with second head injury of season",
+      "summary": "Harelquins are without England full-back George Furbank because of a head injury, among this weekend's Prem teams.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cvy0erd79713o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/cvy0erd79713o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-18T14:01:45.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+      "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+      "summary": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
+      "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T13:49:13.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+      "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+      "summary": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.",
+      "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T13:24:32.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/18/private-equity-401k-labor-department-alts-rule.html",
+      "title": "Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access",
+      "summary": "Alternative asset managers have long wanted to edge into 401(k)-type plans. A new Labor Department rule aims to grant more access.",
+      "url": "https://www.cnbc.com/2026/12/18/private-equity-401k-labor-department-alts-rule.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/18/private-equity-401k-labor-department-alts-rule.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T13:15:02.000Z"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
+      "title": "Remembering artist, writer and filmmaker Frank Miller",
+      "summary": "Miller, who died Dec. 6, wrote influential series for both the Marvel and DC Comics franchises. His credits include Sin City, The Amazing Spider-Man and Daredevil . Originally broadcast in 2005.",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
+      "canonicalUrl": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
+      "source": "NPR · Top Stories",
+      "category": "general",
+      "publishedAt": "2026-12-18T13:12:39.000Z"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
+      "title": "The organization Charlie Kirk founded looks to a post-Trump future",
+      "summary": "An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington.",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
+      "canonicalUrl": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
+      "source": "NPR · Top Stories",
+      "category": "general",
+      "publishedAt": "2026-12-18T13:03:38.000Z"
+    },
+    {
+      "id": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offeri",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "canonicalUrl": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "source": "The Verge · AI",
+      "category": "ai",
+      "publishedAt": "2026-12-18T13:00:03.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=rss&at_campaign=rss",
+      "title": "Arsenal to face PSG in Champions League play-off",
+      "summary": "Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-18T12:57:18.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=rss&at_campaign=rss",
+      "title": "Justin Timberlake tells documentary he was abused as a toddler",
+      "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=rss&at_campaign=rss",
+      "source": "BBC News · World",
+      "category": "general",
+      "publishedAt": "2026-12-18T12:49:23.000Z"
+    },
+    {
+      "id": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+      "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+      "summary": "Microscopic creatures known as tardigrades could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state. Their remarkable resilience, along with their surprisin",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+      "source": "ScienceDaily · Top Science",
+      "category": "academic",
+      "publishedAt": "2026-12-18T12:40:54.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=rss&at_campaign=rss",
+      "title": "Eight people die as floods hit Tanzania's main city",
+      "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+      "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=rss&at_campaign=rss",
+      "source": "BBC News · World",
+      "category": "general",
+      "publishedAt": "2026-12-18T12:34:50.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=rss&at_campaign=rss",
+      "title": "Players will be happy to join Man City - Maresca",
+      "summary": "Manchester City are not planning on making signings in January but players will be \"very happy\" to join despite potential sanctions hanging over the club for breaching the Premier League's financial rules, says manager E",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-18T12:29:26.000Z"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
+      "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
+      "summary": "Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson.",
+      "url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
+      "canonicalUrl": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
+      "source": "NPR · Top Stories",
+      "category": "general",
+      "publishedAt": "2026-12-18T12:24:39.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cr15eek80gy0o?at_medium=rss&at_campaign=rss",
+      "title": "Swindon leave 'mediocre' training ground",
+      "summary": "Swindon Town head coach Andy Woodman tells BBC Radio Wiltshire the Robins' training ground was not up to standard.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr15eek80gy0o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cr15eek80gy0o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-18T12:21:48.000Z"
+    },
+    {
+      "id": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
+      "title": "Ancient Romans may have loved this mysterious plant into extinction",
+      "summary": "Silphium was one of the ancient world’s most treasured plants, valued by Greeks and Romans for its purported contraceptive properties, medicinal uses, and distinctive flavor. The elusive herb resisted cultivation and eve",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
+      "source": "ScienceDaily · Top Science",
+      "category": "academic",
+      "publishedAt": "2026-12-18T12:08:57.000Z"
+    },
+    {
+      "id": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
+      "title": "How does parental leave affect consumption habits?",
+      "summary": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
+      "url": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
+      "canonicalUrl": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
+      "source": "NPR · Top Stories",
+      "category": "general",
+      "publishedAt": "2026-12-18T12:00:00.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=rss&at_campaign=rss",
+      "title": "Pochettino happy with Rashford talks over nightclub appearance",
+      "summary": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-18T11:52:33.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+      "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+      "summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
+      "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T11:51:24.000Z"
+    },
+    {
+      "id": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+      "title": "How prehistoric poop may have changed life on Earth forever",
+      "summary": "One of the most dramatic turning points in the history of life on Earth may have been fueled by something surprisingly ordinary: poop. Scientists propose that the accumulation of animal waste helped drive the Cambrian Ex",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+      "source": "ScienceDaily · Top Science",
+      "category": "academic",
+      "publishedAt": "2026-12-18T11:32:48.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/american-football/videos/cjp3vvvvwg69o?at_medium=rss&at_campaign=rss",
+      "title": "Purdy powers 49ers past Chargers for seventh straight win",
+      "summary": "Brock Purdy throws three touchdowns to lead the San Francisco 49ers to a 31-21 victory over the Los Angeles Chargers.",
+      "url": "https://www.bbc.co.uk/sport/american-football/videos/cjp3vvvvwg69o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/american-football/videos/cjp3vvvvwg69o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-18T11:21:04.000Z"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+      "title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
+      "summary": "Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an \"abiding faith in the power of multilateralism.\"",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+      "canonicalUrl": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+      "source": "NPR · Top Stories",
+      "category": "general",
+      "publishedAt": "2026-12-18T11:00:00.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/ice-hockey/articles/c9j3kk43z1m3o?at_medium=rss&at_campaign=rss",
+      "title": "Rapper's locker room visit regrettable - Sharks",
+      "summary": "The San Jose Sharks say it is \"regrettable\" that rapper Tekashi 6ix9ine, who has a criminal record, visited their locker room after a game.",
+      "url": "https://www.bbc.co.uk/sport/ice-hockey/articles/c9j3kk43z1m3o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/ice-hockey/articles/c9j3kk43z1m3o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-18T10:53:31.000Z"
+    },
+    {
+      "id": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+      "title": "Your voice may reveal how fast your brain and body are aging",
+      "summary": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+      "source": "ScienceDaily · Top Science",
+      "category": "academic",
+      "publishedAt": "2026-12-18T10:47:39.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
+      "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+      "summary": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
+      "url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-18T10:34:01.000Z"
+    },
     {
       "id": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=rss&at_campaign=rss",
       "title": "Ferrari fire head of track engineering Togninalli",
@@ -13,48 +873,8 @@
       "publishedAt": "2026-12-18T10:23:24.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o?at_medium=rss&at_campaign=rss",
-      "title": "'We wanted to win for Demi' – Tenerife dedicate win to De Miguel",
-      "summary": "Tenerife honoured late team-mate Jesus de Miguel with a penalty shootout victory over Andorra,",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-18T10:22:59.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-      "summary": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
-      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-18T10:20:37.000Z"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
-      "title": "The &#x2018;leading indicator of leading indicators&#x2019; is flashing warning signs for profit growth next year",
-      "summary": "The &#x201c;leading indicator of leading indicators&#x201d; is flashing a warning sign over profit growth next year, a team of quantitative analysts say.",
-      "url": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-12-18T10:16:00.000Z"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-      "title": "Nike tests Wall Street&#x2019;s patience with a turnaround that&#x2019;s taking years to manifest",
-      "summary": "Revenue drops again, with particular weakness in Greater China.",
-      "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-12-18T10:14:00.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=rss&at_campaign=rss",
-      "title": "Why this is shaping up to be Premiership season like no other",
+      "title": "Why the Scottish Premiership is Europe's most entertaining league",
       "summary": "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.",
       "url": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=rss&at_campaign=rss",
       "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=rss&at_campaign=rss",
@@ -63,108 +883,8 @@
       "publishedAt": "2026-12-18T10:04:51.000Z"
     },
     {
-      "id": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
-      "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
-      "summary": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
-      "url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-18T10:01:37.000Z"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket",
-      "title": "Lobster salads, famous Justins and a bucket — it's 2026's last news quiz!",
-      "summary": "Plus: How well do you know the Ten Commandments?",
-      "url": "https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket",
-      "canonicalUrl": "https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket",
-      "source": "NPR · Top Stories",
-      "category": "general",
-      "publishedAt": "2026-12-18T10:00:00.000Z"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/18/nx-s1-6069541/reading-first-worked-phonics-literacy",
-      "title": "Washington ditched a plan to teach kids to read. New research suggests it was working",
-      "summary": "The program, Reading First, was abandoned by Congress over concerns about its effectiveness. Years later, some researchers have a different view.",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6069541/reading-first-worked-phonics-literacy",
-      "canonicalUrl": "https://www.npr.org/2026/12/18/nx-s1-6069541/reading-first-worked-phonics-literacy",
-      "source": "NPR · Top Stories",
-      "category": "general",
-      "publishedAt": "2026-12-18T10:00:00.000Z"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
-      "title": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
-      "summary": "Our readers are curious about all kinds of topics — take a look at the list of most viewed stories.",
-      "url": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
-      "canonicalUrl": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
-      "source": "NPR · Top Stories",
-      "category": "general",
-      "publishedAt": "2026-12-18T10:00:00.000Z"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
-      "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
-      "summary": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
-      "canonicalUrl": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
-      "source": "NPR · Top Stories",
-      "category": "general",
-      "publishedAt": "2026-12-18T10:00:00.000Z"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
-      "title": "Large states say they won't enforce the federal hemp THC ban. How will that work?",
-      "summary": "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no.",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
-      "canonicalUrl": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
-      "source": "NPR · Top Stories",
-      "category": "general",
-      "publishedAt": "2026-12-18T10:00:00.000Z"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
-      "title": "Ahead of Luigi Mangione's sentencing, Brian Thompson's family voices sorrow and loss",
-      "summary": "The killing of UnitedHealthcare CEO Brian Thompson has been described by prosecutors as a political execution. Letters from Thompson's family and Mangione's relatives detail personal devastation.",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
-      "canonicalUrl": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
-      "source": "NPR · Top Stories",
-      "category": "general",
-      "publishedAt": "2026-12-18T10:00:00.000Z"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/18/nx-s1-6081656/jacky-liang-funeral",
-      "title": "Jacky Liang's family and community gather to mourn his death in Brooklyn",
-      "summary": "Chinese immigrant Liang Jie Cai, known as Jacky, is remembered as being polite and hardworking. His death, after a brutal beating on a New York subway platform, has sparked outrage and sadness.",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6081656/jacky-liang-funeral",
-      "canonicalUrl": "https://www.npr.org/2026/12/18/nx-s1-6081656/jacky-liang-funeral",
-      "source": "NPR · Top Stories",
-      "category": "general",
-      "publishedAt": "2026-12-18T10:00:00.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=rss&at_campaign=rss",
-      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=rss&at_campaign=rss",
-      "source": "BBC News · World",
-      "category": "general",
-      "publishedAt": "2026-12-18T09:47:36.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=rss&at_campaign=rss",
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=rss&at_campaign=rss",
-      "source": "BBC News · World",
-      "category": "general",
-      "publishedAt": "2026-12-18T09:30:56.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=rss&at_campaign=rss",
-      "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
+      "title": "The vulnerability of Liverpool's new cult hero",
       "summary": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=rss&at_campaign=rss",
       "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=rss&at_campaign=rss",
@@ -183,46 +903,6 @@
       "publishedAt": "2026-12-18T09:11:20.000Z"
     },
     {
-      "id": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
-      "title": "Why Micron&#x2019;s stock is dropping after earnings &#x2014;&#xa0;and weighing down the broader AI trade",
-      "summary": "Micron&#x2019;s earnings report failed to quell Wall Street&#x2019;s fears that the memory boom is peaking.",
-      "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-12-18T09:07:00.000Z"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
-      "title": "British Prime Minister proposes abolishing the unelected House of Lords",
-      "summary": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of parliament with an elected \"Senate of the Nations and Regions.\"",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
-      "canonicalUrl": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
-      "source": "NPR · Top Stories",
-      "category": "general",
-      "publishedAt": "2026-12-18T09:06:24.000Z"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/18/nx-s1-6075972/morning-news-brief",
-      "title": "Morning news brief",
-      "summary": "Commerce Secretary Lutnick faced tough questions in Senate, Congress overrides President's veto of Epstein law, Mangione to be sentenced in federal court over killing of healthcare executive",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6075972/morning-news-brief",
-      "canonicalUrl": "https://www.npr.org/2026/12/18/nx-s1-6075972/morning-news-brief",
-      "source": "NPR · Top Stories",
-      "category": "general",
-      "publishedAt": "2026-12-18T09:01:41.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=rss&at_campaign=rss",
-      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-      "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=rss&at_campaign=rss",
-      "source": "BBC News · World",
-      "category": "general",
-      "publishedAt": "2026-12-18T08:22:27.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=rss&at_campaign=rss",
       "title": "'Bring on relegation' - why some Man Utd fans want the drop",
       "summary": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
@@ -231,26 +911,6 @@
       "source": "BBC Sport",
       "category": "sports",
       "publishedAt": "2026-12-18T08:13:49.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=rss&at_campaign=rss",
-      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=rss&at_campaign=rss",
-      "source": "BBC News · World",
-      "category": "general",
-      "publishedAt": "2026-12-18T08:12:12.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/cr9300k780zlo?at_medium=rss&at_campaign=rss",
-      "title": "Has Ulster's season turned the corner?",
-      "summary": "After winning back-to-back games for the first time this season, can Ulster continue the momentum through a busy festive season?",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cr9300k780zlo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/cr9300k780zlo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-18T08:09:05.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=rss&at_campaign=rss",
@@ -273,16 +933,6 @@
       "publishedAt": "2026-12-18T07:48:21.000Z"
     },
     {
-      "id": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
-      "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
-      "summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
-      "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-18T07:24:26.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o?at_medium=rss&at_campaign=rss",
       "title": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
       "summary": "BBC Sport FPL expert Gianni Buttice looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 16.",
@@ -291,26 +941,6 @@
       "source": "BBC Sport",
       "category": "sports",
       "publishedAt": "2026-12-18T07:11:21.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=rss&at_campaign=rss",
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=rss&at_campaign=rss",
-      "source": "BBC News · World",
-      "category": "general",
-      "publishedAt": "2026-12-18T07:06:04.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=rss&at_campaign=rss",
-      "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-      "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
-      "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=rss&at_campaign=rss",
-      "source": "BBC News · World",
-      "category": "general",
-      "publishedAt": "2026-12-18T07:05:36.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cklyww39400zo?at_medium=rss&at_campaign=rss",
@@ -323,64 +953,24 @@
       "publishedAt": "2026-12-18T06:31:14.000Z"
     },
     {
-      "id": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
-      "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
-      "summary": "The threat of a first-ever strike looms over South Korea’s central bank amid opposition to its potential relocation outside Seoul.",
-      "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-18T06:19:28.000Z"
+      "id": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
+      "title": "This australian frog has a hidden color-shifting superpower",
+      "summary": "An endangered Australian frog has been hiding a remarkable optical secret: color-shifting skin that shimmers between blue and green. The discovery may explain how frogs use sophisticated tricks of light to enhance their ",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
+      "source": "ScienceDaily · Top Science",
+      "category": "academic",
+      "publishedAt": "2026-12-18T04:27:59.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cm2l5pv8zg7ro?at_medium=rss&at_campaign=rss",
-      "title": "Swim England delays historical safeguarding review after missing cases",
-      "summary": "Swim England widens a review after cases missed include a coach who had sex with two teenage girls.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2l5pv8zg7ro?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cm2l5pv8zg7ro?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-18T06:14:58.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
-      "title": "How managers can coach their teams as AI changes the job",
-      "summary": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
-      "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-18T05:01:01.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-      "title": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
-      "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
-      "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-18T05:00:52.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-      "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-18T03:58:03.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=rss&at_campaign=rss",
-      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-      "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=rss&at_campaign=rss",
-      "source": "BBC News · World",
-      "category": "general",
-      "publishedAt": "2026-12-18T03:13:59.000Z"
+      "id": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
+      "title": "Scientists discover a hidden threat to the Arctic’s elusive narwhals",
+      "summary": "Warming Arctic waters could intensify competition for food between seals and narwhals as the marine ecosystem undergoes dramatic changes. Narwhals may be particularly vulnerable because their highly specialized diet coul",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
+      "source": "ScienceDaily · Top Science",
+      "category": "academic",
+      "publishedAt": "2026-12-18T02:54:17.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=rss&at_campaign=rss",
@@ -393,16 +983,6 @@
       "publishedAt": "2026-12-18T02:38:57.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=rss&at_campaign=rss",
-      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-      "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=rss&at_campaign=rss",
-      "source": "BBC News · World",
-      "category": "general",
-      "publishedAt": "2026-12-18T02:02:10.000Z"
-    },
-    {
       "id": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
       "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher e",
@@ -413,34 +993,14 @@
       "publishedAt": "2026-12-18T02:01:55.000Z"
     },
     {
-      "id": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "summary": "&#x201c;I cannot get my head around spending.&#x201d;",
-      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-12-18T01:45:00.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=rss&at_campaign=rss",
-      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-      "summary": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
-      "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=rss&at_campaign=rss",
-      "source": "BBC News · World",
-      "category": "general",
-      "publishedAt": "2026-12-18T01:30:09.000Z"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
-      "title": "Micron&#x2019;s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
-      "summary": "Micron&#x2019;s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
-      "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-12-18T01:07:00.000Z"
+      "id": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm",
+      "title": "Antibiotic use from childhood linked to higher odds of IBS in young adulthood",
+      "summary": "Repeated antibiotic use during childhood and early adulthood has been linked to significantly higher odds of developing IBS by age 24. Scientists suspect that persistent changes to the gut microbiome may help explain thi",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm",
+      "source": "ScienceDaily · Top Science",
+      "category": "academic",
+      "publishedAt": "2026-12-18T00:41:36.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=rss&at_campaign=rss",
@@ -451,16 +1011,6 @@
       "source": "BBC News · World",
       "category": "general",
       "publishedAt": "2026-12-18T00:34:48.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=rss&at_campaign=rss",
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=rss&at_campaign=rss",
-      "source": "BBC News · World",
-      "category": "general",
-      "publishedAt": "2026-12-18T00:32:48.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=rss&at_campaign=rss",
@@ -483,16 +1033,6 @@
       "publishedAt": "2026-12-18T00:02:50.000Z"
     },
     {
-      "id": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-      "summary": "&#x201c;He currently rents and has $30,000 in debt, which isn&#x2019;t unusual for someone his age.&#x201d;",
-      "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-12-18T00:00:00.000Z"
-    },
-    {
       "id": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
       "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
       "summary": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
@@ -501,106 +1041,6 @@
       "source": "CNBC · Finance",
       "category": "finance",
       "publishedAt": "2026-12-17T23:33:36.000Z"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "title": "&#x2018;My wife thinks I&#x2019;d be foolish to give him money&#x2019;: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "summary": "&#x201c;He&#x2019;s promised to pay me back in full by the end of March.&#x201d;",
-      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-12-17T23:18:00.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=rss&at_campaign=rss",
-      "title": "Third seed Price knocked out of World Championship",
-      "summary": "Gerwyn Price suffers the biggest shock of the PDC World Championship so far - suffering an opening-round exit after an under-par performance against Australian Raymond Smith.",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-17T23:16:12.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
-      "title": "FDA approves Novo's next-generation obesity injection, Glemway",
-      "summary": "It's the first approval of a product that combines GLP-1 – the active ingredient in Novo's Wegovy – with another compound that targets the amylin pathway.",
-      "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-17T23:15:12.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=rss&at_campaign=rss",
-      "title": "Vrancken's Hearts keep believing to secure landmark win",
-      "summary": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-17T23:14:55.000Z"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
-      "title": "Chip stocks just entered a new bull market. Here&#x2019;s what history says could happen next.",
-      "summary": "A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year.",
-      "url": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-12-17T23:11:00.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=rss&at_campaign=rss",
-      "title": "World Darts Championship schedule and results",
-      "summary": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace.",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-17T23:09:55.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=rss&at_campaign=rss",
-      "title": "Netflix wins US rights for 2030 & 2034 World Cups",
-      "summary": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-17T23:09:32.000Z"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
-      "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
-      "summary": "Glemway, Novo&#x2019;s newest weight-loss drug, targets GLP-1 as well as another peptide called amylin.",
-      "url": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-12-17T23:07:00.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
-      "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
-      "summary": "Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men's World Cups.",
-      "url": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-17T22:55:07.000Z"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
-      "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here&#x2019;s what it means for Social Security.",
-      "summary": "Census data flash a warning sign for an aging America",
-      "url": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-12-17T22:51:00.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=rss&at_campaign=rss",
@@ -613,16 +1053,6 @@
       "publishedAt": "2026-12-17T22:41:04.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=rss&at_campaign=rss",
-      "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
-      "summary": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-17T22:30:26.000Z"
-    },
-    {
       "id": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
       "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
       "summary": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
@@ -631,36 +1061,6 @@
       "source": "CNBC · Finance",
       "category": "finance",
       "publishedAt": "2026-12-17T22:15:31.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=rss&at_campaign=rss",
-      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-      "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=rss&at_campaign=rss",
-      "source": "BBC News · World",
-      "category": "general",
-      "publishedAt": "2026-12-17T22:13:02.000Z"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
-      "title": "The EU fines TikTok $2 billion over its 'addictive' design",
-      "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
-      "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
-      "canonicalUrl": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
-      "source": "NPR · Top Stories",
-      "category": "general",
-      "publishedAt": "2026-12-17T22:09:22.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=rss&at_campaign=rss",
-      "title": "Talksport commentator Nicholas apologises for suicide remark",
-      "summary": "Talksport commentator Mark Nicholas apologises after making a reference to suicide on the opening day of England's first Test in South Africa.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-17T22:05:43.000Z"
     },
     {
       "id": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
@@ -683,16 +1083,6 @@
       "publishedAt": "2026-12-17T21:40:31.000Z"
     },
     {
-      "id": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-      "title": "NYC Council passes delivery bill that targets Amazon’s package network",
-      "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
-      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-17T21:33:21.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=rss&at_campaign=rss",
       "title": "Man Utd target defender Simakan - Friday's gossip",
       "summary": "Manchester United target defender Mohamed Simakan, but are likely to miss out on Jean-Philippe Mateta, while Juventus are also keen on Mateta, and Mateo Kovacic is on AC Milan's radar.",
@@ -701,166 +1091,6 @@
       "source": "BBC Sport",
       "category": "sports",
       "publishedAt": "2026-12-17T21:24:52.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
-      "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
-      "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
-      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-17T21:15:30.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html",
-      "title": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
-      "summary": "Some states are still working to restore full service for unemployment benefits. Here's where payments may be affected.",
-      "url": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-17T21:14:42.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
-      "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
-      "summary": "Stellantis said it \"firmly denies the rumors of a capital increase\" and is \"not considering a capital increase.\"",
-      "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-17T21:13:23.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
-      "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
-      "summary": "Daniela Amodei, the co-founder and president of Anthropic, is now the richest self-made woman in America, worth roughly $32 billion.",
-      "url": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-17T20:56:22.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
-      "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
-      "summary": "Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight.",
-      "url": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-17T20:54:19.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
-      "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-      "summary": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.",
-      "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-17T19:58:18.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
-      "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-      "summary": "The person hired will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy.\"",
-      "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-17T19:53:03.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-      "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-      "summary": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
-      "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-17T19:47:04.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-      "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
-      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-17T19:40:59.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=rss&at_campaign=rss",
-      "title": "How debutant Tribe seized the day in the Bullring",
-      "summary": "In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - this is how he seized the day in Johannesburg.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-17T19:32:40.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-      "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-      "summary": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
-      "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-17T19:27:45.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_medium=rss&at_campaign=rss",
-      "title": "British equestrian stars 'blindsided' by Brisbane 2032 decision",
-      "summary": "British equestrian stars tell BBC Sport they are \"worried\" that the sport's disciplines have missed out on an automatic spot at the Brisbane 2032 Olympics.",
-      "url": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-17T19:25:59.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=rss&at_campaign=rss",
-      "title": "Two men charged as Spurs' Udogie allegedly threatened with gun",
-      "summary": "A football agent is one of two men to be charged by police after Tottenham defender Destiny Udogie is allegedly threatened with an imitation gun.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-17T19:24:16.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-      "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
-      "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
-      "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-17T19:15:04.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o?at_medium=rss&at_campaign=rss",
-      "title": "ECB announces new framework to protect county game",
-      "summary": "The ECB introduces a new financial framework designed to protect the long-term health of county cricket.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-17T18:56:35.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/articles/c84gnnv3925lo?at_medium=rss&at_campaign=rss",
-      "title": "Olympic gold medallist Dixon dies aged 91",
-      "summary": "Winter Olympic gold medallist Robin Dixon, known as Lord Glentoran, dies aged 91.",
-      "url": "https://www.bbc.co.uk/sport/articles/c84gnnv3925lo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/articles/c84gnnv3925lo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-17T18:56:31.000Z"
     },
     {
       "id": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
@@ -873,16 +1103,6 @@
       "publishedAt": "2026-12-17T18:53:08.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/motorsport/articles/ckwy99593lx8o?at_medium=rss&at_campaign=rss",
-      "title": "F1 dream 'not finished' for IndyCar recruit Dunne",
-      "summary": "Formula 2 champion Alex Dunne says his goal of racing in Formula 1 is \"not finished\" as he eyes up a possible dual-role along with his confirmed IndyCar schedule.",
-      "url": "https://www.bbc.co.uk/sport/motorsport/articles/ckwy99593lx8o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/motorsport/articles/ckwy99593lx8o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-17T18:14:55.000Z"
-    },
-    {
       "id": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
       "title": "You can use Claude to dictate text in other apps and websites now",
       "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After tu",
@@ -891,26 +1111,6 @@
       "source": "The Verge · AI",
       "category": "ai",
       "publishedAt": "2026-12-17T18:12:25.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html",
-      "title": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
-      "summary": "Both brands are owned by Volkswagen Group, which has plans to grow its U.S. presence in the years ahead as part of a turnaround plan for the German automaker.",
-      "url": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-17T18:10:00.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
-      "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
-      "summary": "The company unveiled \"quick write,\" which allows users to talk instead of type into \"almost any app or website\" on a computer, and updates to its voice mode.",
-      "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-17T18:01:52.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=rss&at_campaign=rss",
@@ -933,46 +1133,6 @@
       "publishedAt": "2026-12-17T16:29:22.000Z"
     },
     {
-      "id": "https://www.cnbc.com/2026/12/17/how-to-protect-financial-accounts-from-cyberattacks.html",
-      "title": "How to protect your money and data from AI threats — and prepare for outages",
-      "summary": "Cybersecurity experts say a few simple steps can help protect your money if hackers strike. Start by securing your accounts and keeping some cash on hand.",
-      "url": "https://www.cnbc.com/2026/12/17/how-to-protect-financial-accounts-from-cyberattacks.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/17/how-to-protect-financial-accounts-from-cyberattacks.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-17T16:26:22.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/boxing/articles/ck5y11ve2wz8o?at_medium=rss&at_campaign=rss",
-      "title": "High stakes for 'different animal' Cacace against Ball",
-      "summary": "The possibility of an undisputed super-featherweight showdown may be tantalisingly close, but Anthony Cacace and Nick Ball are focusing only on their title bout in Belfast.",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/ck5y11ve2wz8o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/boxing/articles/ck5y11ve2wz8o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-17T16:22:48.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=rss&at_campaign=rss",
-      "title": "Ex-England star Ince charged with assaulting police officer",
-      "summary": "The ex-Manchester United and Liverpool star was allegedly seen driving above the speed limit.",
-      "url": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-17T15:31:35.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-      "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-      "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
-      "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-17T15:30:43.000Z"
-    },
-    {
       "id": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
       "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
       "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an",
@@ -991,26 +1151,6 @@
       "source": "The Verge · AI",
       "category": "ai",
       "publishedAt": "2026-12-17T13:30:00.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/c54gnnzkvpyxo?at_medium=rss&at_campaign=rss",
-      "title": "Smith joins Hearn's expanding rugby stable",
-      "summary": "Northampton and England fly-half Fin Smith confirmed as the latest addition to promoter Eddie Hearn's Matchroom talent agency.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c54gnnzkvpyxo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/c54gnnzkvpyxo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-17T13:17:33.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-      "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
-      "summary": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
-      "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-17T13:06:02.000Z"
     },
     {
       "id": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
@@ -1043,24 +1183,14 @@
       "publishedAt": "2026-12-17T11:43:09.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=rss&at_campaign=rss",
-      "title": "Belgian FA considers legal action against Fifa over Balogun",
-      "summary": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=rss&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/sport/cricket/articles/crn4kkjgej1xo?at_medium=rss&at_campaign=rss",
+      "title": "Who is England's new batter Asa Tribe?",
+      "summary": "Asa Tribe is the first Glamorgan player since Simon Jones in 2005 to win an England Test cap.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/crn4kkjgej1xo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/cricket/articles/crn4kkjgej1xo?at_medium=rss&at_campaign=rss",
       "source": "BBC Sport",
       "category": "sports",
-      "publishedAt": "2026-12-17T11:05:43.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=rss&at_campaign=rss",
-      "title": "McIlroy goes close to hole-in-one with putter",
-      "summary": "Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida.",
-      "url": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-17T10:44:15.000Z"
+      "publishedAt": "2026-12-17T10:50:41.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o?at_medium=rss&at_campaign=rss",
@@ -1071,136 +1201,6 @@
       "source": "BBC Sport",
       "category": "sports",
       "publishedAt": "2026-12-17T10:02:11.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo?at_medium=rss&at_campaign=rss",
-      "title": "Will Sheikh Mansour be forced to sell Man City?",
-      "summary": "One name was conspicuous by its absence in the so-called 'circle of trust' for Manchester City's financial wrong-doing - that of owner Sheikh Mansour. Could the IFR still force a sale?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-17T09:55:54.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=rss&at_campaign=rss",
-      "title": "Chelsea ease past OH Leuven to reach Champions League quarter-finals",
-      "summary": "Goals from teenagers Nelly Las and Lola Brown help Chelsea beat Belgian champions OH Leuven 4-0 to secure their place in the quarter-finals of the Women's Champions League.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-17T09:49:31.000Z"
-    },
-    {
-      "id": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the A",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026",
-      "canonicalUrl": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026",
-      "source": "MIT Technology Review · AI",
-      "category": "ai",
-      "publishedAt": "2026-12-17T09:40:09.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo?at_medium=rss&at_campaign=rss",
-      "title": "Big-money signings are sustainable, says CEO - what's going on at PSL?",
-      "summary": "The Pakistan Super League's chief executive tells BBC Sport its big-money signings are sustainable - and are part of a plan to be biggest league in the world.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-17T08:47:00.000Z"
-    },
-    {
-      "id": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
-      "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
-      "summary": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed a",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
-      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
-      "source": "ScienceDaily · Top Science",
-      "category": "academic",
-      "publishedAt": "2026-12-17T08:16:48.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=rss&at_campaign=rss",
-      "title": "The Spurs player who returned four months after brain surgery",
-      "summary": "Lenna Gunning-Williams had major surgery to remove part of her skull - but recovered within four months to play for Tottenham.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-17T07:59:07.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/articles/cmjwjejddxp4o?at_medium=rss&at_campaign=rss",
-      "title": "Weekly sports quiz: Who won SPOTY team of the year?",
-      "summary": "How much attention have you paid to what's happened in the world of sport over the past seven days?",
-      "url": "https://www.bbc.co.uk/sport/articles/cmjwjejddxp4o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/articles/cmjwjejddxp4o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-17T07:55:01.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=rss&at_campaign=rss",
-      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-      "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
-      "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=rss&at_campaign=rss",
-      "source": "BBC News · World",
-      "category": "general",
-      "publishedAt": "2026-12-17T07:52:54.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno?at_medium=rss&at_campaign=rss",
-      "title": "I've always been called slow & now I know why - Joyce",
-      "summary": "Joe Joyce reveals how a neurodivergence diagnosis has changed his outlook after spending 40 years living in \"hard mode\".",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-17T06:20:18.000Z"
-    },
-    {
-      "id": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
-      "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
-      "summary": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternat",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
-      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
-      "source": "ScienceDaily · Top Science",
-      "category": "academic",
-      "publishedAt": "2026-12-17T05:50:58.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-      "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-      "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
-      "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-17T05:07:40.000Z"
-    },
-    {
-      "id": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
-      "title": "NASA’s Roman Space Telescope just captured 300 million stars in a single image",
-      "summary": "NASA’s Roman Space Telescope captured an astonishing 300 million stars in a single 10-billion-pixel panorama of the Milky Way, and its vision has since become even sharper. The telescope will create unprecedented cosmic ",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
-      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
-      "source": "ScienceDaily · Top Science",
-      "category": "academic",
-      "publishedAt": "2026-12-17T02:57:16.000Z"
-    },
-    {
-      "id": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
-      "title": "Ancient cave walls have been hiding human DNA for thousands of years",
-      "summary": "Scientists have discovered that cave walls can preserve ancient human DNA for thousands of years, revealing invisible traces of prehistoric people. The breakthrough could unlock long-lost secrets about our ancestors and ",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
-      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
-      "source": "ScienceDaily · Top Science",
-      "category": "academic",
-      "publishedAt": "2026-12-17T02:04:31.000Z"
     }
   ],
   "sourceHealth": [
@@ -1255,7 +1255,7 @@
     {
       "name": "BBC News · World",
       "ok": true,
-      "itemCount": 22,
+      "itemCount": 21,
       "error": null
     },
     {
