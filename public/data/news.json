@@ -1,16 +1,546 @@
 {
-  "generatedAt": "2026-12-28T13:03:04.716Z",
+  "generatedAt": "2026-12-29T00:37:14.762Z",
   "stale": false,
   "items": [
     {
+      "id": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+      "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+      "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
+      "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-29T00:21:14.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=rss&at_campaign=rss",
+      "title": "How Canada is turning its cultural hits into a soft power play",
+      "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+      "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=rss&at_campaign=rss",
+      "source": "BBC News · World",
+      "category": "general",
+      "publishedAt": "2026-12-29T00:08:40.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=rss&at_campaign=rss",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=rss&at_campaign=rss",
+      "source": "BBC News · World",
+      "category": "general",
+      "publishedAt": "2026-12-29T00:02:30.000Z"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+      "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+      "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bri",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+      "canonicalUrl": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+      "source": "NPR · Top Stories",
+      "category": "general",
+      "publishedAt": "2026-12-28T23:12:47.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=rss&at_campaign=rss",
+      "title": "Second seed Van Veen out after superb Gurney comeback",
+      "summary": "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-28T23:10:35.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+      "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-28T22:49:48.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+      "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
+      "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-28T22:02:35.000Z"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+      "title": "Cuba vows defiance after U.S. military strikes",
+      "summary": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+      "canonicalUrl": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+      "source": "NPR · Top Stories",
+      "category": "general",
+      "publishedAt": "2026-12-28T21:59:07.000Z"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless",
+      "title": "Military analyst calls U.S. strikes on Cuba 'reckless'",
+      "summary": "NPR's Elissa Nadworny talks with Jennifer Kavanagh, senior fellow & director of military analysis at Defense Priorities, about the U.S. strikes on Cuba.",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless",
+      "canonicalUrl": "https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless",
+      "source": "NPR · Top Stories",
+      "category": "general",
+      "publishedAt": "2026-12-28T21:56:21.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+      "title": "Trump calls the Fed America&#x2019;s biggest enemy. Here&#x2019;s why &#x2014; and why he can&#x2019;t stop rate hikes.",
+      "summary": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president&#x2019;s attacks, and Democrats are vowing to block any Trump moves to e",
+      "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-12-28T20:59:00.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+      "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+      "summary": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets &#x2014; any disruption could cause a supply glut",
+      "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-12-28T20:55:00.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=rss&at_campaign=rss",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=rss&at_campaign=rss",
+      "source": "BBC News · World",
+      "category": "general",
+      "publishedAt": "2026-12-28T20:28:25.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=rss&at_campaign=rss",
+      "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+      "summary": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-28T20:08:37.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+      "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+      "canonicalUrl": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-28T20:02:19.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+      "title": "The housing market is still struggling, but prices keep rising. Here's why",
+      "summary": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
+      "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-28T19:56:55.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+      "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+      "summary": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-28T19:49:20.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo?at_medium=rss&at_campaign=rss",
+      "title": "McParland hat-trick helps Northampton past Quins",
+      "summary": "Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try shootout at Allianz Stadium.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-28T19:47:10.000Z"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+      "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+      "summary": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+      "canonicalUrl": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+      "source": "NPR · Top Stories",
+      "category": "general",
+      "publishedAt": "2026-12-28T19:34:09.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+      "title": "The &#x2018;Dogs of the Dow&#x2019; have lagged the S&P 500 for years. This blue-chip strategy does better.",
+      "summary": "When picking dividend stocks, look beyond simply the yield",
+      "url": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-12-28T19:31:00.000Z"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+      "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
+      "summary": "The Constitution gives Congress the authority to declare war. But it has often been hesitant to rein in presidents who expand their powers as \"commander in chief.\" A new congress could change that.",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+      "canonicalUrl": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+      "source": "NPR · Top Stories",
+      "category": "general",
+      "publishedAt": "2026-12-28T19:30:58.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=rss&at_campaign=rss",
+      "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+      "summary": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-28T19:25:37.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+      "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins &#x2014; what&#x2019;s next?",
+      "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+      "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-12-28T19:15:00.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=rss&at_campaign=rss",
+      "title": "Stokesian Sonny shows he can handle the heat",
+      "summary": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-28T19:06:37.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "title": "My brother took in our father &#x2014; now he&#x2019;s evicting my sisters from our family home. What can I do?",
+      "summary": "&#x201c;He has given them until March 2027 to move out.&#x201d;",
+      "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-12-28T19:00:00.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+      "title": "It&#x2019;s not just chips &#x2014; how new controls on exports to China could hit the broader AI trade",
+      "summary": "Optical stocks are falling and rare earth stocks are rallying as Trump&#x2019;s comments about the bill to restrict AI chip exports could spark retaliation from China.",
+      "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-12-28T18:13:00.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+      "title": "Gifting $19,000 tax-free sounds simple &#x2014; until family expectations and strings attached get in the way",
+      "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+      "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-12-28T17:45:00.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=rss&at_campaign=rss",
+      "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
+      "summary": "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-28T17:40:29.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+      "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
+      "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-28T17:31:11.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=rss&at_campaign=rss",
+      "title": "Man Utd transfer stance could open door to Amad exit",
+      "summary": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-28T17:25:57.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-28T17:16:45.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+      "title": "Social Security&#x2019;s new name for age 62 comes with a warning &#x2014; a &#x2018;minimum&#x2019; claim could now lock in a 45% cut for life",
+      "summary": "The new names are honest. The trust fund is not: the &#x201c;standard&#x201d; benefit is scheduled to pay 78% in late 2032.",
+      "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-12-28T17:06:00.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+      "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+      "summary": "Nvidia could be the surprise 'contrarian' pick of 2027",
+      "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-28T16:59:21.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories",
+      "title": "The retirement cost families aren&#x2019;t talking about",
+      "summary": "The difference between healthcare and long-term care may not become clear until you&#x2019;re living through it.",
+      "url": "https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-12-28T16:55:00.000Z"
+    },
+    {
+      "id": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+      "title": "Strange distortions in cosmic light could unmask dark matter",
+      "summary": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could he",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+      "source": "ScienceDaily · Top Science",
+      "category": "academic",
+      "publishedAt": "2026-12-28T16:53:48.000Z"
+    },
+    {
       "id": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-      "title": "U.S. closes Cuba airspace to commercial flights after attack",
+      "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
       "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
       "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
       "canonicalUrl": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
       "source": "CNBC · Finance",
       "category": "finance",
-      "publishedAt": "2026-12-28T13:00:02.000Z"
+      "publishedAt": "2026-12-28T16:52:31.000Z"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+      "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+      "summary": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.",
+      "url": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+      "canonicalUrl": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+      "source": "NPR · Top Stories",
+      "category": "general",
+      "publishedAt": "2026-12-28T16:42:44.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=rss&at_campaign=rss",
+      "title": "Horner in the running to be Ferrari team boss",
+      "summary": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-28T16:25:32.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=rss&at_campaign=rss",
+      "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
+      "summary": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-28T16:21:26.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=rss&at_campaign=rss",
+      "title": "Brilliant Bedingham leaves England needing history",
+      "summary": "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-28T16:06:35.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/boxing/articles/cv0llzdjnlz5o?at_medium=rss&at_campaign=rss",
+      "title": "Paul considering retirement after defeat by Doumbe",
+      "summary": "Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cv0llzdjnlz5o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/boxing/articles/cv0llzdjnlz5o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-28T16:05:27.000Z"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+      "title": "&#x2018;Should I retire to become a babysitting grandma?&#x2019; was our most popular retirement question this year",
+      "summary": "One woman&#x2019;s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
+      "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+      "canonicalUrl": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+      "source": "MarketWatch · Top Stories",
+      "category": "finance",
+      "publishedAt": "2026-12-28T15:58:00.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/cq4ggx1rxpzjo?at_medium=rss&at_campaign=rss",
+      "title": "Scotland's Brown and McBeth poised to exit Glasgow in summer",
+      "summary": "Gregor Brown and Nathan McBeth are likely to become the latest Scotland internationals to leave Glasgow Warriors at the end of the season.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cq4ggx1rxpzjo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/cq4ggx1rxpzjo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-28T15:42:36.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=rss&at_campaign=rss",
+      "title": "Sunderland great Kerr dies aged 79",
+      "summary": "Former Sunderland captain Bobby Kerr dies at the age of 79.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-28T15:41:22.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/horse-racing/articles/c6700qp8rw1po?at_medium=rss&at_campaign=rss",
+      "title": "Final Demand tears up the script in Savills Chase",
+      "summary": "Final Demand tears up the script on day three of the Leopardstown Christmas Festival to claim the Savills Chase.",
+      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c6700qp8rw1po?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/horse-racing/articles/c6700qp8rw1po?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-28T15:37:18.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/horse-racing/articles/cwvggevn3k6eo?at_medium=rss&at_campaign=rss",
+      "title": "Fishery Lane claims shock 33-1 Welsh Grand National win",
+      "summary": "Outsider Fishery Lane wins the Welsh Grand National over the fences at Chepstow.",
+      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cwvggevn3k6eo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/horse-racing/articles/cwvggevn3k6eo?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-28T15:31:23.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=rss&at_campaign=rss",
+      "title": "Hibs hit with double stand closure over pyro displays",
+      "summary": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=rss&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-28T15:30:19.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
+      "title": "Here's when it may make sense to reduce your 401(k) contributions",
+      "summary": "While saving as much as you can for retirement is important, there are times when it might be wise to direct some of that money toward other financial goals.",
+      "url": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-28T15:15:10.000Z"
+    },
+    {
+      "id": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes ",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "canonicalUrl": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge · AI",
+      "category": "ai",
+      "publishedAt": "2026-12-28T15:13:10.000Z"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+      "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+      "summary": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+      "canonicalUrl": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+      "source": "NPR · Top Stories",
+      "category": "general",
+      "publishedAt": "2026-12-28T15:00:24.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=rss&at_campaign=rss",
+      "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+      "summary": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
+      "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=rss&at_campaign=rss",
+      "source": "BBC News · World",
+      "category": "general",
+      "publishedAt": "2026-12-28T14:47:15.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-28T14:33:25.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "title": "Trump says he will let export control bill become law without his signature",
+      "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-28T14:21:13.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=rss&at_campaign=rss",
+      "title": "Why has the US launched an attack on Cuba?",
+      "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+      "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=rss&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=rss&at_campaign=rss",
+      "source": "BBC News · World",
+      "category": "general",
+      "publishedAt": "2026-12-28T14:19:07.000Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+      "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+      "summary": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
+      "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+      "canonicalUrl": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+      "source": "CNBC · Finance",
+      "category": "finance",
+      "publishedAt": "2026-12-28T13:00:41.000Z"
     },
     {
       "id": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
@@ -23,16 +553,6 @@
       "publishedAt": "2026-12-28T13:00:00.000Z"
     },
     {
-      "id": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-      "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-      "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
-      "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-28T12:48:41.000Z"
-    },
-    {
       "id": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
       "title": "The year AI broke our faith in the written world",
       "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been c",
@@ -41,16 +561,6 @@
       "source": "The Verge · AI",
       "category": "ai",
       "publishedAt": "2026-12-28T12:30:00.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=rss&at_campaign=rss",
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=rss&at_campaign=rss",
-      "source": "BBC News · World",
-      "category": "general",
-      "publishedAt": "2026-12-28T12:28:29.000Z"
     },
     {
       "id": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
@@ -71,26 +581,6 @@
       "source": "BBC Sport",
       "category": "sports",
       "publishedAt": "2026-12-28T12:23:48.000Z"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories",
-      "title": "U.S. strikes Cuba. Why tech stocks were already falling.",
-      "summary": "Who will get chips now that U.S. restrictions look like they&#x2019;re here to stay. Also, U.S. strikes on Cuba come as Wall Street kicks off its final trading week of 2026.",
-      "url": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-12-28T12:16:00.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/cmy00pjykg82o?at_medium=rss&at_campaign=rss",
-      "title": "Murphy pleased as in-form Ulster show 'ruthless' side",
-      "summary": "Ulster head coach Richie Murphy says his side's bonus-point win over Connacht shows they are \"moving in the right direction\".",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmy00pjykg82o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/cmy00pjykg82o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-28T12:10:24.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=rss&at_campaign=rss",
@@ -123,14 +613,14 @@
       "publishedAt": "2026-12-28T12:00:00.000Z"
     },
     {
-      "id": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
-      "title": "Google just pulled off a surprising AI comeback. Here&#x2019;s how.",
-      "summary": "After missed deadlines and a selloff in Alphabet shares, Google&#x2019;s Gemini models are back in the AI race &#x2014; for now",
-      "url": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-12-28T12:00:00.000Z"
+      "id": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+      "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+      "summary": "Singapore brings criminal charges against Megaspeed, a Singapore-based data center company at the center of the Nvidia scandal.",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+      "canonicalUrl": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+      "source": "NPR · Top Stories",
+      "category": "general",
+      "publishedAt": "2026-12-28T11:48:20.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o?at_medium=rss&at_campaign=rss",
@@ -163,16 +653,6 @@
       "publishedAt": "2026-12-28T11:00:00.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=rss&at_campaign=rss",
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=rss&at_campaign=rss",
-      "source": "BBC News · World",
-      "category": "general",
-      "publishedAt": "2026-12-28T10:58:53.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo?at_medium=rss&at_campaign=rss",
       "title": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
       "summary": "BBC Scotland's chief sports writer Tom English guides us through a dramatic and event-filled 12 months in Scottish football.",
@@ -183,94 +663,24 @@
       "publishedAt": "2026-12-28T10:48:42.000Z"
     },
     {
-      "id": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-      "title": "My brother took in our father &#x2014; now he&#x2019;s evicting my sisters from our family home. What can I do?",
-      "summary": "&#x201c;He has given them until March 2027 to move out.&#x201d;",
-      "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-12-28T10:30:00.000Z"
+      "id": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
+      "title": "A common eye health supplement could supercharge cancer treatments",
+      "summary": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its bene",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
+      "source": "ScienceDaily · Top Science",
+      "category": "academic",
+      "publishedAt": "2026-12-28T10:42:26.000Z"
     },
     {
-      "id": "https://www.marketwatch.com/story/check-out-the-holiday-decor-of-jonathan-scotts-and-zooey-deschanels-9-5-million-l-a-home-4aa5e4e8?mod=mw_rss_topstories",
-      "title": "Check out the holiday decor of Jonathan Scott&#x2019;s and Zooey Deschanel&#x2019;s $9.5 million L.A. home",
-      "summary": "&#x201c;Property Brothers&#x201d; star Jonathan Scott has opened the doors of the Los Angeles home he shares with fianc&#xe9;, Zooey Deschanel, to show off the couple&#x2019;s lavish Christmas decorations.",
-      "url": "https://www.marketwatch.com/story/check-out-the-holiday-decor-of-jonathan-scotts-and-zooey-deschanels-9-5-million-l-a-home-4aa5e4e8?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/check-out-the-holiday-decor-of-jonathan-scotts-and-zooey-deschanels-9-5-million-l-a-home-4aa5e4e8?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-12-28T10:02:00.000Z"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
-      "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
-      "summary": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and healthy",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
-      "canonicalUrl": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
-      "source": "NPR · Top Stories",
-      "category": "general",
-      "publishedAt": "2026-12-28T10:00:00.000Z"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
-      "title": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
-      "summary": "This year we profiled people who are helping to make the world a better place — from a teenage boy who became a menstrual educator to a health worker who lost his salary but still keeps seeing patients.",
-      "url": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
-      "canonicalUrl": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
-      "source": "NPR · Top Stories",
-      "category": "general",
-      "publishedAt": "2026-12-28T10:00:00.000Z"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
-      "title": "How botched executions and a firing squad defined the death penalty in 2026",
-      "summary": "Botched lethal injections and the military's first firing squad execution in more than half a century made headlines in 2026, as public support for the death penalty sunk to new lows.",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
-      "canonicalUrl": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
-      "source": "NPR · Top Stories",
-      "category": "general",
-      "publishedAt": "2026-12-28T10:00:00.000Z"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines",
-      "title": "Crime keeps falling. Researchers are studying ways to keep it that way",
-      "summary": "It's the fourth straight year of declining crime rates, following an uptick during the pandemic. Crime analysts are working to understand how to harness that energy for the long term.",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines",
-      "canonicalUrl": "https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines",
-      "source": "NPR · Top Stories",
-      "category": "general",
-      "publishedAt": "2026-12-28T10:00:00.000Z"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease",
-      "title": "Could GLP-1s be a longevity drug — or is the hype ahead of the science?",
-      "summary": "GLP-1s have been shown to combat obesity, diabetes, sleep apnea and heart disease. Some experts think they may also be the next anti-aging drug, even in people without these chronic conditions.",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease",
-      "canonicalUrl": "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease",
-      "source": "NPR · Top Stories",
-      "category": "general",
-      "publishedAt": "2026-12-28T10:00:00.000Z"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/singer-james-taylor-reveals-likely-cause-of-fire-that-destroyed-his-massachusetts-home-6188b72b?mod=mw_rss_topstories",
-      "title": "Singer James Taylor reveals likely cause of fire that destroyed his Massachusetts home",
-      "summary": "Legendary singer James Taylor has revealed what he believes sparked the devastating fire that reduced his longtime Massachusetts home to ashes earlier this month.",
-      "url": "https://www.marketwatch.com/story/singer-james-taylor-reveals-likely-cause-of-fire-that-destroyed-his-massachusetts-home-6188b72b?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/singer-james-taylor-reveals-likely-cause-of-fire-that-destroyed-his-massachusetts-home-6188b72b?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-12-28T09:58:00.000Z"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/28/nx-s1-6088731/morning-news-brief",
-      "title": "Morning news brief",
-      "summary": "President Trump says the U.S. launched \"a precision strike\" against Cuba, Singapore charges Megaspeed over alleged transfers of AI chips, demonstrators protests against Israel's new prime minister.",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6088731/morning-news-brief",
-      "canonicalUrl": "https://www.npr.org/2026/12/28/nx-s1-6088731/morning-news-brief",
-      "source": "NPR · Top Stories",
-      "category": "general",
-      "publishedAt": "2026-12-28T09:49:54.000Z"
+      "id": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+      "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+      "summary": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how th",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+      "source": "ScienceDaily · Top Science",
+      "category": "academic",
+      "publishedAt": "2026-12-28T09:53:23.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=rss&at_campaign=rss",
@@ -313,18 +723,8 @@
       "publishedAt": "2026-12-28T08:29:23.000Z"
     },
     {
-      "id": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
-      "title": "Trump says U.S. launched 'precision strike' against Cuba, Cuba calls the attack 'unjustified'",
-      "summary": "Trump said the U.S. struck the military facility in Havana to \"eliminate its offensive drone and missile program.\" Cuba's President says it seeks to avoid military escalation, but vowed to defend it.",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
-      "canonicalUrl": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
-      "source": "NPR · Top Stories",
-      "category": "general",
-      "publishedAt": "2026-12-28T08:20:42.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=rss&at_campaign=rss",
-      "title": "Japan executes man who stabbed 19 people in a care home",
+      "title": "Japan executes man who stabbed 19 people to death in a care home",
       "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
       "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=rss&at_campaign=rss",
       "canonicalUrl": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=rss&at_campaign=rss",
@@ -341,26 +741,6 @@
       "source": "BBC Sport",
       "category": "sports",
       "publishedAt": "2026-12-28T07:15:18.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o?at_medium=rss&at_campaign=rss",
-      "title": "Who am I? Plus today's other quizzes",
-      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-28T06:38:24.000Z"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
-      "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-      "summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
-      "canonicalUrl": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
-      "source": "NPR · Top Stories",
-      "category": "general",
-      "publishedAt": "2026-12-28T06:31:56.000Z"
     },
     {
       "id": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
@@ -393,16 +773,6 @@
       "publishedAt": "2026-12-28T04:28:56.000Z"
     },
     {
-      "id": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-      "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
-      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-28T04:04:59.000Z"
-    },
-    {
       "id": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
       "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
       "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
@@ -431,16 +801,6 @@
       "source": "BBC News · World",
       "category": "general",
       "publishedAt": "2026-12-28T03:10:33.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-      "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
-      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-28T02:29:02.000Z"
     },
     {
       "id": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
@@ -473,36 +833,6 @@
       "publishedAt": "2026-12-28T01:13:42.000Z"
     },
     {
-      "id": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-      "title": "&#x2018;I&#x2019;m no Warren Buffett&#x2019;: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-      "summary": "&#x201c;I have no other income beyond Social Security, which I started receiving at 62.&#x201d;",
-      "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-12-28T01:02:00.000Z"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "title": "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
-      "summary": "The National Security Agency warned that AI&#x2019;s ability to improve itself could overwhelm current security defenses.",
-      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-12-28T00:30:00.000Z"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-      "title": "&#x2018;I&#x2019;m tired of being gouged&#x2019;: Buying an SUV could break my &#x2018;rate lock&#x2019; and double my $1,700 car insurance. What can I do?",
-      "summary": "&#x201c;We have been under a rate lock with a major car-insurance company for a couple of years.&#x201d;",
-      "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-12-28T00:15:00.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=rss&at_campaign=rss",
       "title": "Who has made Troy's Premier League team of the week?",
       "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
@@ -511,16 +841,6 @@
       "source": "BBC Sport",
       "category": "sports",
       "publishedAt": "2026-12-27T23:56:04.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=rss&at_campaign=rss",
-      "title": "Greaves makes history with win to reach last 16",
-      "summary": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-27T23:45:03.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=rss&at_campaign=rss",
@@ -553,16 +873,6 @@
       "publishedAt": "2026-12-27T23:05:52.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=rss&at_campaign=rss",
-      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-      "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-27T23:01:46.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=rss&at_campaign=rss",
       "title": "Should Arsenal's goal have been ruled out for handball?",
       "summary": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kai Havertz's goal for Arsenal at Crystal Palace.",
@@ -573,26 +883,6 @@
       "publishedAt": "2026-12-27T23:01:18.000Z"
     },
     {
-      "id": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-      "title": "Trump says he will let export-control bill become law without his signature",
-      "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
-      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-27T22:58:31.000Z"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-      "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
-      "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-12-27T22:56:00.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=rss&at_campaign=rss",
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
       "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
@@ -601,36 +891,6 @@
       "source": "BBC News · World",
       "category": "general",
       "publishedAt": "2026-12-27T22:37:54.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-      "title": "2 big things we're watching in the stock market in the week ahead",
-      "summary": "The Federal Reserve's December meeting minutes are the main event.",
-      "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-      "canonicalUrl": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-27T22:30:10.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/golf/articles/c6wyy7rp4x9yo?at_medium=rss&at_campaign=rss",
-      "title": "Woods wants to play majors in 2027 after 'long journey'",
-      "summary": "Tiger Woods targets a return to golf's major championships next year as he reflects on embarking on his \"long journey\" back to the sport's elite level.",
-      "url": "https://www.bbc.co.uk/sport/golf/articles/c6wyy7rp4x9yo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/golf/articles/c6wyy7rp4x9yo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-27T22:11:59.000Z"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-      "title": "&#x2018;The house feels hostile as we age&#x2019;: We spent $35,000 making our &#x2018;forever&#x2019; home safe for our retirement",
-      "summary": "Our home of 30 years isn&#x2019;t meant for aging in place, but we can&#x2019;t afford to leave it.",
-      "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-      "canonicalUrl": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-      "source": "MarketWatch · Top Stories",
-      "category": "finance",
-      "publishedAt": "2026-12-27T21:54:00.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o?at_medium=rss&at_campaign=rss",
@@ -651,16 +911,6 @@
       "source": "BBC Sport",
       "category": "sports",
       "publishedAt": "2026-12-27T21:50:09.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/cmp33we756kpo?at_medium=rss&at_campaign=rss",
-      "title": "Munster defeat Leinster in gruelling affair",
-      "summary": "Munster get the better of Leinster in an intense and sometimes bad-tempered United Rugby Championship match at Thomond Park.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmp33we756kpo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/cmp33we756kpo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-27T21:45:36.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=rss&at_campaign=rss",
@@ -693,26 +943,6 @@
       "publishedAt": "2026-12-27T21:32:14.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=rss&at_campaign=rss",
-      "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
-      "summary": "Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-27T21:32:06.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=rss&at_campaign=rss",
-      "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
-      "summary": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-27T21:30:29.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=rss&at_campaign=rss",
       "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
       "summary": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
@@ -721,36 +951,6 @@
       "source": "BBC Sport",
       "category": "sports",
       "publishedAt": "2026-12-27T21:11:37.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=rss&at_campaign=rss",
-      "title": "Inter weigh up Donnarumma move - Monday's gossip",
-      "summary": "Manchester City goalkeeper Gianluigi Donnarumma a target for Inter Milan, Arsenal revive interest in Juventus winger Kenan Yildiz, Liverpool cool enthusiasm for Milan centre-back Koni de Winter, plus more.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-27T20:48:13.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo?at_medium=rss&at_campaign=rss",
-      "title": "Tigers ransack Bath to storm back to top of Prem",
-      "summary": "Leicester blow Bath away with four tries before the break to return to the top of the Prem with a superb victory at The Rec.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-27T20:27:08.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/cxzddln95vn7o?at_medium=rss&at_campaign=rss",
-      "title": "Ulster beat Connacht in festive derby to extend run",
-      "summary": "Resurgent Ulster continue their winning run as they come from behind to secure a bonus-point win over Connacht in an entertaining United Rugby Championship derby at Affidea Stadium.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cxzddln95vn7o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/cxzddln95vn7o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-27T19:35:56.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=rss&at_campaign=rss",
@@ -763,26 +963,6 @@
       "publishedAt": "2026-12-27T19:14:52.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=rss&at_campaign=rss",
-      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-      "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=rss&at_campaign=rss",
-      "source": "BBC News · World",
-      "category": "general",
-      "publishedAt": "2026-12-27T19:07:14.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3q01gq9o?at_medium=rss&at_campaign=rss",
-      "title": "Exeter seal dramatic win over Saracens in Prem",
-      "summary": "Exeter score a late penalty to hold on as they beat Saracens 20-19 in a dramatic Prem encounter.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3q01gq9o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3q01gq9o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-27T17:58:20.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=rss&at_campaign=rss",
       "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
@@ -793,26 +973,6 @@
       "publishedAt": "2026-12-27T17:51:10.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=rss&at_campaign=rss",
-      "title": "South Africa apology after Markram's bat hits fan",
-      "summary": "South Africa apologise after a bat thrown by opener Aiden Markram rebounded and struck an England supporter on the second day of the second Test.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-27T17:50:43.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=rss&at_campaign=rss",
-      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-      "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
-      "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=rss&at_campaign=rss",
-      "source": "BBC News · World",
-      "category": "general",
-      "publishedAt": "2026-12-27T16:40:24.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=rss&at_campaign=rss",
       "title": "Captain's dream Atkinson a true all-rounder - Agnew",
       "summary": "Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.",
@@ -821,16 +981,6 @@
       "source": "BBC Sport",
       "category": "sports",
       "publishedAt": "2026-12-27T16:40:12.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=rss&at_campaign=rss",
-      "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
-      "summary": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-27T16:20:12.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=rss&at_campaign=rss",
@@ -923,16 +1073,6 @@
       "publishedAt": "2026-12-27T11:04:16.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/ck053335mdy9o?at_medium=rss&at_campaign=rss",
-      "title": "Will 2027 finally see Ireland end hoodoo on biggest stage?",
-      "summary": "From World Cups and Lions tours in Australia, to huge Six Nations games at the Aviva Stadium, there is plenty to look forward to in 2027 for Irish Rugby.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ck053335mdy9o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/ck053335mdy9o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-27T10:42:51.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=rss&at_campaign=rss",
       "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
       "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
@@ -941,16 +1081,6 @@
       "source": "BBC News · World",
       "category": "general",
       "publishedAt": "2026-12-27T09:13:58.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=rss&at_campaign=rss",
-      "title": "Five WSL players we should all know about for 2027",
-      "summary": "BBC Sport takes a look at five under-the-radar players in the Women's Super League.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-27T08:35:14.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=rss&at_campaign=rss",
@@ -1063,26 +1193,6 @@
       "publishedAt": "2026-12-26T17:47:54.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=rss&at_campaign=rss",
-      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
-      "summary": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-26T16:28:27.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
-      "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
-      "summary": "Decision coach Nell McShane Wulfhart weighs in on this reader question in the first installment of her advice column on CNBC Make It \"Decide This for Me!\"",
-      "url": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
-      "canonicalUrl": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-26T14:06:01.000Z"
-    },
-    {
       "id": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
       "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
       "summary": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool sample",
@@ -1091,116 +1201,6 @@
       "source": "ScienceDaily · Top Science",
       "category": "academic",
       "publishedAt": "2026-12-26T13:54:53.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-      "title": "Buffett's children remain in control at Berkshire... for now",
-      "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
-      "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-26T13:52:10.000Z"
-    },
-    {
-      "id": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
-      "title": "Scientists discover a surprising reason why your heart can’t heal itself",
-      "summary": "Scientists have discovered that the machinery responsible for keeping the heart beating also actively prevents its muscle cells from regenerating. Unlocking this suppressed ability could eventually lead to new ways of re",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
-      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
-      "source": "ScienceDaily · Top Science",
-      "category": "academic",
-      "publishedAt": "2026-12-26T12:50:01.000Z"
-    },
-    {
-      "id": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
-      "title": "James Webb spots a monster black hole from the dawn of time",
-      "summary": "Astronomers have discovered the most distant quasar ever seen, shining just 630 million years after the Big Bang. Confirmed by the James Webb Space Telescope, it contains a supermassive black hole hundreds of millions of",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
-      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
-      "source": "ScienceDaily · Top Science",
-      "category": "academic",
-      "publishedAt": "2026-12-26T10:08:27.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=rss&at_campaign=rss",
-      "title": "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
-      "summary": "After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-26T07:54:39.000Z"
-    },
-    {
-      "id": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
-      "title": "Arctic sea ice is hiding far more life than scientists expected",
-      "summary": "The seemingly lifeless Arctic sea ice conceals a bustling ecosystem of tiny marine animals that survive months of darkness and near-starvation. Scientists discovered that the ice provides a vital winter refuge, feeding g",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
-      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
-      "source": "ScienceDaily · Top Science",
-      "category": "academic",
-      "publishedAt": "2026-12-26T06:29:17.000Z"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-      "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
-      "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-      "canonicalUrl": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-      "source": "CNBC · Finance",
-      "category": "finance",
-      "publishedAt": "2026-12-26T06:00:01.000Z"
-    },
-    {
-      "id": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
-      "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
-      "summary": "A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scientists accidentally unc",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
-      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
-      "source": "ScienceDaily · Top Science",
-      "category": "academic",
-      "publishedAt": "2026-12-26T04:28:36.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=rss&at_campaign=rss",
-      "title": "Cockroaches, memes and cricket: What got India talking in 2026",
-      "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
-      "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=rss&at_campaign=rss",
-      "source": "BBC News · World",
-      "category": "general",
-      "publishedAt": "2026-12-26T02:46:24.000Z"
-    },
-    {
-      "id": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
-      "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
-      "summary": "Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales. While these enormous newcomers are benefiting from a shifting abundance of",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
-      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
-      "source": "ScienceDaily · Top Science",
-      "category": "academic",
-      "publishedAt": "2026-12-25T15:33:18.000Z"
-    },
-    {
-      "id": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
-      "title": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
-      "summary": "A seemingly ordinary spiral galaxy photographed by Hubble hides a remarkable secret: its inner stars and gas rotate perpendicular to the rest of the galaxy. Scientists suspect that an ancient galactic merger may be respo",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
-      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
-      "source": "ScienceDaily · Top Science",
-      "category": "academic",
-      "publishedAt": "2026-12-25T13:46:57.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=rss&at_campaign=rss",
-      "title": "When England's players held a Christmas panto",
-      "summary": "How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=rss&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=rss&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-25T12:04:29.000Z"
     }
   ],
   "sourceHealth": [
@@ -1231,7 +1231,7 @@
     {
       "name": "BBC Sport",
       "ok": true,
-      "itemCount": 87,
+      "itemCount": 82,
       "error": null
     },
     {
